@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://easymedicalink.sastoukadigital.com/article.html</loc>
@@ -287,5 +287,32 @@
   </url>
   <url>
     <loc>https://easymedicalink.sastoukadigital.com/es-module-urgences.html</loc>
+  </url>
+  <url>
+    <loc>https://easymedicalink.sastoukadigital.com/video-presentation.html</loc>
+  </url>
+  <url>
+    <loc>https://easymedicalink.sastoukadigital.com/en-video-presentation.html</loc>
+  </url>
+  <url>
+    <loc>https://easymedicalink.sastoukadigital.com/es-video-presentation.html</loc>
+  </url>
+  <url>
+    <loc>https://easymedicalink.sastoukadigital.com/video-experience-medicale.html</loc>
+  </url>
+  <url>
+    <loc>https://easymedicalink.sastoukadigital.com/en-video-experience-medicale.html</loc>
+  </url>
+  <url>
+    <loc>https://easymedicalink.sastoukadigital.com/es-video-experience-medicale.html</loc>
+  </url>
+  <url>
+    <loc>https://easymedicalink.sastoukadigital.com/video-solutions-medicales.html</loc>
+  </url>
+  <url>
+    <loc>https://easymedicalink.sastoukadigital.com/en-video-solutions-medicales.html</loc>
+  </url>
+  <url>
+    <loc>https://easymedicalink.sastoukadigital.com/es-video-solutions-medicales.html</loc>
   </url>
 </urlset>
