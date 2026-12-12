@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>EasyMedicalink User Guide</title><meta content="EasyMedicalink user guide: downloads, first sign-in, local networking and clinical modules." name="description"/>
+<link href="https://easymedicalink.sastoukadigital.com/guide/en/" rel="canonical"/><link href="https://easymedicalink.sastoukadigital.com/guide/" hreflang="fr" rel="alternate"/><link href="https://easymedicalink.sastoukadigital.com/guide/en/" hreflang="en" rel="alternate"/><link href="https://easymedicalink.sastoukadigital.com/guide/es/" hreflang="es" rel="alternate"/><link href="https://easymedicalink.sastoukadigital.com/guide/" hreflang="x-default" rel="alternate"/><link href="../guide.css" rel="stylesheet"/></head>
+<body id="top"><a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><div class="frame head"><a class="wordmark" href="/en.html"><span aria-hidden="true">✚</span> EasyMedicalink</a><nav aria-label="FR / EN / ES" class="locales"><a href="../" hreflang="fr" lang="fr">FR</a><a aria-current="page" href="../en/" hreflang="en" lang="en">EN</a><a href="../es/" hreflang="es" lang="es">ES</a></nav></div></header>
+<section class="hero"><div class="frame"><div class="eyebrow">EASYMEDICALINK · SASTOUKA DIGITAL</div><h1>User guide</h1><p>Install EasyMedicalink, set up access and explore the modules at your own pace.</p><div class="buttons"><a class="button primary" href="/en.html#telecharger">Downloads</a><a class="button neutral" href="/en.html">Website home</a></div></div></section>
+<div class="frame layout"><aside aria-label="In this guide"><details class="index" open=""><summary>In this guide</summary><nav><ol><li><a href="#chapter-01">Introduction</a></li><li><a href="#guide-premiers-pas">Download from the official website</a></li><li><a href="#chapter-03">Module Overview</a></li><li><a href="#chapter-04">1. Sign-in and Activation</a></li><li><a href="#guide-reseau-local">Connect another PC or phone over the local network</a></li><li><a href="#chapter-06">2. Home (Main Dashboard)</a></li><li><a href="#chapter-07">3. Administration Module</a></li><li><a href="#chapter-08">4. Appointments Module</a></li><li><a href="#chapter-09">5. Consultation Module</a></li><li><a href="#chapter-10">Inpatient Care Module</a></li><li><a href="#chapter-11">6. Patients Module</a></li><li><a href="#chapter-12">7. Billing Module</a></li><li><a href="#chapter-13">8. Laboratory Module</a></li><li><a href="#chapter-14">9. Radiology Module</a></li><li><a href="#chapter-15">10. Pharmacy &amp; Inventory Module</a></li><li><a href="#chapter-16">11. Accounting Module</a></li><li><a href="#chapter-17">12. Statistics Module</a></li><li><a href="#chapter-18">13. Medical AI Assistant and Synapse (Guide)</a></li><li><a href="#chapter-19">14. Emergency Care Module</a></li><li><a href="#chapter-20">15. Maternity Module</a></li><li><a href="#chapter-21">16. Waiting Room TV</a></li></ol></nav></details></aside>
+<main id="content"><div class="notice">Application screenshots use demonstration data. The interface may differ depending on your operating system and downloaded package.</div>
+<div class="guide-chapter" id="chapter-01">
+<h2>Introduction</h2>
+<p>Welcome to the EasyMedicaLink user guide. This application is designed to simplify the day-to-day running of your clinic or medical practice.</p>
+<p>This guide takes you <strong>step by step</strong> through all the features.</p>
+</div>
+<div class="guide-chapter" id="guide-premiers-pas">
+<h2 id="guide-site-officiel">Download from the official website</h2>
+<ol class="mt-3">
+<li>Open the official Sastouka Digital website. On the home page, click the download button (“Télécharger le logiciel” on the French site).</li><li>Choose Win64 for 64-bit Windows, Win32 for 32-bit Windows, or Android (APK) to install the app on an Android device.</li><li>Find the file in your browser’s downloads. On Windows, extract a ZIP before opening the app. You do not need an APK or EXE to access an existing server in a browser.</li>
+</ol>
+<p><a class="btn btn-sm btn-outline-secondary" href="/en.html" rel="noopener noreferrer">Open the official website</a></p>
+<figure class="mx-auto mb-4">
+<a aria-label="Enlarge screenshot : Site home page: download button" class="eml-guide-image-link" href="../media/guide_connexion_v553/site_home_alt.png" rel="noopener noreferrer">
+<img alt="Site home page: download button" class="d-block rounded border shadow-sm" decoding="async" height="1000" loading="lazy" src="../media/guide_connexion_v553/site_home_alt.png" width="1440"/>
+</a>
+<figcaption class="mt-2">Screenshot of the official website.</figcaption>
+</figure>
+<figure class="mx-auto mb-4">
+<a aria-label="Enlarge screenshot : Windows or Android download options" class="eml-guide-image-link" href="../media/guide_connexion_v553/site_download_alt.png" rel="noopener noreferrer">
+<img alt="Windows or Android download options" class="d-block rounded border shadow-sm" decoding="async" height="562" loading="lazy" src="../media/guide_connexion_v553/site_download_alt.png" width="1440"/>
+</a>
+<figcaption class="mt-2">Screenshot of the official website.</figcaption>
+</figure>
+<p>If the official website does not open, GitHub also lists the Windows and Android files for version 4.0.5. This does not mean those packages are V553. <a href="https://github.com/Sastouka/EasyMedicaLinkLocale/releases/tag/v1.0.0" rel="noopener noreferrer">View version 4.0.5 files on GitHub</a></p>
+</div>
+<div class="guide-chapter" id="chapter-03">
+<h2>Module Overview</h2>
+<p>EasyMedicaLink has several modules, each covering an aspect of managing your clinic. Your access depends on your <strong>role</strong> and the <strong>permissions</strong> granted by your administrator.</p>
+<div class="table-responsive"> <table class="module-table">
+<thead>
+<tr>
+<th>Module</th>
+<th>Main Function</th>
+<th>Typical Roles</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> Administration</td>
+<td>User management, general settings and licenses.</td>
+<td><strong>Admin</strong></td>
+</tr>
+<tr>
+<td>Inpatient Care</td>
+<td>Admissions, bed tracking, monitoring vital signs and discharge.</td>
+<td>Administrator, Physician, Nurse</td>
+</tr>
+<tr>
+<td> Patients</td>
+<td>Patient records, badges and handoff to consultation.</td>
+<td><strong>Admin</strong>, <strong>Assistant</strong>, <strong>Physician</strong></td>
+</tr>
+<tr>
+<td> Appointments</td>
+<td>Appointment scheduling and waiting room management.</td>
+<td><strong>Admin</strong>, <strong>Assistant</strong>, <strong>Physician</strong></td>
+</tr>
+<tr>
+<td> Consultation</td>
+<td>Recording consultation details, prescriptions and certificates.</td>
+<td><strong>Physician</strong></td>
+</tr>
+<tr>
+<td> Billing</td>
+<td>Issuing invoices, recording payments and preparing financial reports.</td>
+<td><strong>Admin</strong>, <strong>Accountant</strong>, <strong>Assistant</strong></td>
+</tr>
+<tr>
+<td> Laboratory</td>
+<td>Managing laboratory tests and results.</td>
+<td><strong>Laboratory Staff</strong>, <strong>Physician</strong>, <strong>Admin</strong></td>
+</tr>
+<tr>
+<td> Radiology</td>
+<td>Managing imaging examinations and results.</td>
+<td><strong>Radiologist</strong>, <strong>Physician</strong>, <strong>Admin</strong></td>
+</tr>
+<tr>
+<td> Pharmacy &amp; Inventory</td>
+<td>Product inventory, stock movements and alerts.</td>
+<td><strong>Pharmacist / Storeroom Staff</strong>, <strong>Admin</strong></td>
+</tr>
+<tr>
+<td> Accounting</td>
+<td>Managing income, expenses, payroll and tax documents.</td>
+<td><strong>Accountant</strong>, <strong>Admin</strong></td>
+</tr>
+<tr>
+<td> Statistics</td>
+<td>Dashboards, key performance indicators and activity charts.</td>
+<td><strong>Admin</strong>, <strong>Physician</strong></td>
+</tr>
+<tr>
+<td> AI Assistant</td>
+<td>Medical assistant for decision support and document analysis.</td>
+<td><strong>Admin</strong>, <strong>Physician</strong></td>
+</tr>
+<tr>
+<td> Emergency Care</td>
+<td>Triage, vital signs, emergency procedures, prescriptions, tests and case log.</td>
+<td>Depending on account permissions</td>
+</tr>
+<tr>
+<td> Maternity</td>
+<td>Pregnancy follow-up, obstetric examinations, prescriptions, tests and records.</td>
+<td>Depending on account permissions</td>
+</tr>
+<tr>
+<td> Waiting Room TV</td>
+<td>Displays the patient being called and the waiting queue.</td>
+<td>Depending on account permissions</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="small text-muted mt-3">The roles in this table are indicative. Actual access depends on which modules are enabled and which permissions the account has.</p>
+</div>
+<div class="guide-chapter" id="chapter-04">
+<h2>1. Sign-in and Activation</h2>
+<p>This module manages <strong>access to the application</strong> and verifies <strong>whether your license is valid</strong>.</p>
+<h3>Sign-in Page</h3>
+<p>This is where you start with EasyMedicaLink. Enter your credentials to access the application.</p>
+<div class="guide-item">
+<div class="text-content"><strong>Role Selection</strong> : Choose your role (<strong>Admin</strong>, <strong>Physician</strong>, <strong>Assistant</strong>, etc.) for this session. Your role determines which features you can use.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Email Field</strong> : Enter your registered email address.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Password Field</strong> : Enter your password.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>“Sign In” Button</strong> : Click to verify your credentials and open the application.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>“Create an Account” Link</strong> : Allows a new administrator to register.</div>
+</div>
+<p class="alert alert-info"><strong>Note</strong> : To use all the features of this page and subsequent pages in this guide, first sign in to the main application as an administrator in another tab.</p>
+<div class="my-4" data-guide-walkthrough="login">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Choose your user role." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/login-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Choose your user role." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/login-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Choose your user role.</li><li>Enter the email address associated with your account.</li><li>Enter your password.</li><li>Select Sign in.</li></ol>
+</div>
+<div id="guide-local-recovery">
+<h3>Account recovery without email</h3>
+<p>Primary administrator: from the home page, open the side menu and choose “Change password.” On the “Security” screen, open “Recovery code” and confirm your current password. You do not need to change it.</p>
+<p>The code is shown once. Write it down or print it and keep it somewhere safe, separate from the computer. Do not share it.</p>
+<p>If you forget your password, open “Forgot password” on the computer hosting the application, choose recovery by code, and set a new password. The code can only be used once. Generate a new one after regaining access.</p>
+<div aria-labelledby="guide-recovery-gallery-title" class="mt-4">
+<h4 id="guide-recovery-gallery-title">Recovery in pictures</h4>
+<p class="text-muted">Demo screenshots. Select an image to enlarge it.</p>
+<figure class="mb-4 mx-auto">
+<a aria-label="Enlarge screenshot : 1. Generate the recovery code" class="eml-guide-image-link" href="../media/guide_recovery_v551/generate-en.jpg" rel="noopener noreferrer">
+<img alt="1. Generate the recovery code" class="img-fluid d-block rounded border shadow-sm" decoding="async" height="715" loading="lazy" src="../media/guide_recovery_v551/generate-en.jpg" width="1100"/>
+</a>
+<figcaption class="mt-2 fw-semibold">1. Generate the recovery code</figcaption>
+<ol class="mt-2 mb-0">
+<li>Enter your current password.</li><li>Select Generate. Write down the code shown only once, then store it somewhere safe.</li>
+</ol>
+</figure>
+<figure class="mb-4 mx-auto">
+<a aria-label="Enlarge screenshot : 2. Recover your account" class="eml-guide-image-link" href="../media/guide_recovery_v551/recover-en.jpg" rel="noopener noreferrer">
+<img alt="2. Recover your account" class="img-fluid d-block rounded border shadow-sm" decoding="async" height="715" loading="lazy" src="../media/guide_recovery_v551/recover-en.jpg" width="1100"/>
+</a>
+<figcaption class="mt-2 fw-semibold">2. Recover your account</figcaption>
+<ol class="mt-2 mb-0">
+<li>Enter the email address you use to sign in.</li><li>Enter the recovery code you saved.</li><li>Choose a new password with at least 14 characters.</li><li>Enter the same password again in the confirmation field.</li><li>Submit the password reset.</li>
+</ol>
+</figure>
+<figure class="mb-4 mx-auto">
+<a aria-label="Enlarge screenshot : 3. Check that the password reset succeeded" class="eml-guide-image-link" href="../media/guide_recovery_v551/complete-en.jpg" rel="noopener noreferrer">
+<img alt="3. Check that the password reset succeeded" class="img-fluid d-block rounded border shadow-sm" decoding="async" height="715" loading="lazy" src="../media/guide_recovery_v551/complete-en.jpg" width="1100"/>
+</a>
+<figcaption class="mt-2 fw-semibold">3. Check that the password reset succeeded</figcaption>
+<ol class="mt-2 mb-0">
+<li>Check the confirmation message.</li><li>Return to sign-in and use your new password.</li>
+</ol>
+</figure>
+</div>
+<div class="alert alert-info mt-3 mb-3"><strong>After account recovery</strong><div>Once the password has been reset, the old code no longer works. Sign in with your new password, then generate and save a new code in “Change password” → “Recovery code.”</div></div>
+<p>Other user accounts: if you forget your password, ask your clinic administrator to set a new one from your record in “Administration.” The administrator’s recovery code is not for other accounts.</p>
+<p>Recovery by code is available only if the feature is enabled for your installation. If the “Recovery code” button is missing, do not sign out just to test it.</p>
+</div>
+<h3>Registration Page</h3>
+<p>This page is only for <strong>creating the main administrator account</strong> for the clinic. The email address identifies the account. Local recovery does not send email.</p>
+<div class="guide-item">
+<div class="text-content"><strong>Email Field</strong> : The email address to associate with this administrator account.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Password and Confirmation Fields</strong> : Set and confirm your password.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Clinic or Practice Name</strong> : The official name of your practice.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Date Founded (Clinic)</strong> : The date on which your clinic was established.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Address</strong> : The street address of your clinic.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Phone</strong> : The clinic’s contact number.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>“Register” Button</strong> : Creates your administrator account.</div>
+</div>
+<p class="alert alert-info">Set up your recovery code after signing in, as soon as the feature is available for your installation.</p>
+<div class="my-4" data-guide-walkthrough="register-identity">
+<h4>1. Practice details</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Enter your name and practice details." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/register-identity-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Enter your name and practice details." class="d-block rounded border shadow-sm" decoding="async" height="395" loading="lazy" src="../media/guide_walkthrough_v551/register-identity-en.jpg" width="670"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Enter your name and practice details.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="register-setup">
+<h4>2. Specialty and home page</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Choose the specialty and the shortcuts to show on the home page." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/register-setup-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Choose the specialty and the shortcuts to show on the home page." class="d-block rounded border shadow-sm" decoding="async" height="535" loading="lazy" src="../media/guide_walkthrough_v551/register-setup-en.jpg" width="670"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="2"><li>Choose the specialty and the shortcuts to show on the home page.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="register-install">
+<h4>3 to 5. Password and account creation</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Choose and confirm a password." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/register-install-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Choose and confirm a password." class="d-block rounded border shadow-sm" decoding="async" height="334" loading="lazy" src="../media/guide_walkthrough_v551/register-install-en.jpg" width="670"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="3"><li>Choose and confirm a password.</li><li>Read and accept the terms if you agree.</li><li>Select Sign &amp; Install to finish.</li></ol>
+</div>
+<h3>Activation Page</h3>
+<p>If your license is invalid or has expired, the application redirects you here. Use this page to maintain full access to the application.</p>
+<div class="guide-item">
+<div class="text-content"><strong>Machine ID</strong> : The unique identifier for your device. It is needed to generate an activation key.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Key (Optional)</strong> : Enter your activation key here if support provided one.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>“7-day Trial” Button</strong> : Starts a free trial so you can try the application.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>“1 Month”,</strong>, <strong>“1 Year”,</strong>, <strong>“Unlimited”</strong> : These buttons let you choose a subscription plan and proceed to payment.</div>
+</div>
+<p class="alert alert-warning"><strong>Important</strong> : The <strong>trial plan</strong> usually starts automatically when the administrator account is created. Once the trial ends, choose a paid plan to keep using the application.</p>
+<div class="my-4" data-guide-walkthrough="activation-key">
+<h4>Activate with a key, without making a payment</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Open “I have an activation key.”" class="eml-guide-image-link" href="../media/guide_walkthrough_v551/activation-key-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Open “I have an activation key.”" class="d-block rounded border shadow-sm" decoding="async" height="652" loading="lazy" src="../media/guide_walkthrough_v551/activation-key-en.jpg" width="836"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Open “I have an activation key.”</li><li>Select the plan that matches your key.</li><li>Enter your activation key.</li><li>Confirm activation. No payment is shown here.</li></ol>
+</div>
+</div>
+<div class="guide-chapter" id="guide-reseau-local">
+<h2>Connect another PC or phone over the local network</h2>
+<p>Start EasyMedicaLink on the main device, complete your first sign-in and finish the initial setup if prompted. Leave the app open; it runs the local server.</p>
+<h3 class="mt-4">1. Find the address on the host device</h3>
+<p>On the main device’s sign-in screen, find the local network panel and copy the full address, including the port. If you are already signed in, open a private browser window on the same device and use the same local address: keep the host and port and change the path to /login. Leave the app and your existing session open. The address in the screenshot is an example.</p>
+<figure class="mx-auto mb-4">
+<a aria-label="Enlarge screenshot : 1. Find the address on the host device" class="eml-guide-image-link" href="../media/guide_connexion_v553/lan-host-en.jpg" rel="noopener noreferrer">
+<img alt="1. Find the address on the host device" class="d-block rounded border shadow-sm" decoding="async" height="158" loading="lazy" src="../media/guide_connexion_v553/lan-host-en.jpg" width="444"/>
+</a>
+<figcaption class="mt-2">Actual sign-in screen with a sample address.</figcaption>
+</figure>
+<h3 class="mt-4">2. Connect from another PC</h3>
+<p>Connect the second PC to the same private network (Wi-Fi or Ethernet). Paste the full address into Edge or Chrome, then sign in with your server account. If EasyMedicaLink is already running locally on this PC, you can also select the option to switch local servers, enter the address and connect.</p>
+<figure class="mx-auto mb-4">
+<a aria-label="Enlarge screenshot : 2. Connect from another PC" class="eml-guide-image-link" href="../media/guide_connexion_v553/lan-pc-en.jpg" rel="noopener noreferrer">
+<img alt="2. Connect from another PC" class="d-block rounded border shadow-sm" decoding="async" height="229" loading="lazy" src="../media/guide_connexion_v553/lan-pc-en.jpg" width="444"/>
+</a>
+<figcaption class="mt-2">Server switch on a PC, with a sample address.</figcaption>
+</figure>
+<h3 class="mt-4">3. Connect from a phone</h3>
+<p>Join the same private Wi-Fi on your phone, then open the full address in the browser. If you use the Android app and the option is available on its sign-in screen, you can also enter that address in the local server switcher. Sign in with your server account.</p>
+<figure class="mx-auto mb-4">
+<a aria-label="Enlarge screenshot : 3. Connect from a phone" class="eml-guide-image-link" href="../media/guide_connexion_v553/lan-mobile-en.jpg" rel="noopener noreferrer">
+<img alt="3. Connect from a phone" class="d-block rounded border shadow-sm" decoding="async" height="244" loading="lazy" src="../media/guide_connexion_v553/lan-mobile-en.jpg" width="348"/>
+</a>
+<figcaption class="mt-2">The same screen at phone width, with a sample address.</figcaption>
+</figure>
+<h3>If the page does not open</h3>
+<p>Check that the server is still running, both devices are on the same private network (not guest Wi-Fi), and the address and port match the ones shown on the host. Do not use 127.0.0.1 on the second device. If Windows blocks access, ask your network administrator to check the private-network firewall. Do not expose the address or port to the internet.</p>
+</div>
+<div class="guide-chapter" id="chapter-06">
+<h2>2. Home (Main Dashboard)</h2>
+<p>After signing in successfully, you are taken to the home page. It is your command center, giving you quick access to every application module through interactive icons.</p>
+<h3>Home Page Layout</h3>
+<p>The home page is divided into several main sections:</p>
+<ul>
+<li><strong>Clinic Header</strong> : Shows your clinic’s name (e.g., "Clinique Horizon Baobab"), the name of the signed-in physician (e.g., "Marième Ndiaye") and the location (e.g., "LIEU"), as well as today’s date (e.g., "12/12/2026").</li>
+<li>Shortcuts open the modules available to your role. On a phone, swipe horizontally through the cards in each category. The sun/moon button in the home banner changes the display mode without replacing your colour theme.</li>
+<li><strong>Side Menu</strong>: Open it by clicking the icon at the upper left. It includes quick options such as <strong>Sign out</strong> and <strong>Changing your password</strong>.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="home">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : On a computer, find the menu on the left. On a phone, open it with the menu button." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/home-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : On a computer, find the menu on the left. On a phone, open it with the menu button." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/home-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>On a computer, find the menu on the left. On a phone, open it with the menu button.</li><li>Open Patients to find a record.</li><li>Open Consultations to start a consultation.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Tip</strong> : Module icons are dynamic. Only modules available to your role appear here, so each user sees a clean, relevant interface.</p>
+</div>
+<div class="guide-chapter" id="chapter-07">
+<h2>3. Administration Module</h2>
+<p>This module is accessible via the icon  on the dashboard and is <strong>restricted to administrators</strong>. It gives administrators full control over application settings, user accounts, and clinic data.</p>
+<h3>Main Page: Administrator Dashboard</h3>
+<p>This page brings together all the tools for managing your EasyMedicaLink environment in the following sections:</p>
+<ul>
+<li>License information shows your account’s plan and primary administrator address.</li>
+<li><strong>General Application Settings</strong> :
+                                    <ul>
+<li>Fields for the <strong>Clinic or Practice Name</strong>, the <strong>Physician name</strong> for the lead physician, the <strong>Location</strong>.</li>
+<li>Select the <strong>Theme</strong> to set the application's appearance.</li>
+<li>Set the <strong>Currency</strong> (e.g., MAD or EUR) and the default <strong>VAT Rate (%)</strong>.</li>
+<li>Set the <strong>Appointment Start and End Times</strong> and the <strong>Interval</strong> between slots for online booking.</li>
+<li>For branded PDFs, use a complete letterhead with the clinic name, a small logo at the top, contact details in the footer and a subtle watermark in the centre. Import the letterhead rather than the standalone logo, then check the preview.</li>
+<li><strong>"Save Settings" button</strong> to save your changes.</li>
+</ul>
+</li>
+<li><strong>Manage Lists (Medications, Lab Tests, Imaging Exams)</strong> :
+                                    <ul>
+<li>Three separate text boxes let you customize the lists of <strong>Medications</strong>, d'<strong>Lab tests</strong> and <strong>Radiology</strong> displayed in the Consultation module. Enter each item on a separate line.</li>
+<li><strong>"Save Lists" button</strong> to save these custom lists.</li>
+</ul>
+</li>
+<li><strong>Patient Access and Unavailability</strong> :
+                                    <ul>
+<li>Displays a <strong>Booking Link</strong> unique to your clinic and a <strong>QR Code</strong> you can share with patients so they can book online. The <strong>"Copy Link"</strong> button is available.</li>
+<li>Section <strong>"Manage Unavailability"</strong> for adding periods when the practice is closed, with start and end dates and a reason. Patients cannot book online during those periods. An <strong>"Add a Period"</strong> button and <strong>"Delete"</strong> buttons for existing periods are provided.</li>
+</ul>
+</li>
+<li><strong>Account Administration</strong> :
+                                    <ul>
+<li>Form <strong>"Create an Account"</strong> for adding new users (<strong>Physicians</strong>, <strong>Assistants</strong>, <strong>Accountants</strong>, <strong>Lab Specialists</strong>, <strong>Radiologists</strong>, <strong>Pharmacy &amp; Inventory</strong>). Set their <strong>Last name</strong>, <strong>First name</strong>, <strong>Phone</strong>, <strong>Role</strong>, <strong>Password</strong> and the <strong>Page Access Permissions</strong> (for specific modules). For assistants, you can link a <strong>Linked Physician</strong>.</li>
+<li>Table <strong>"Admin Accounts"</strong> listing all users managed by this administrator. For each user, you can:
+                                            <ul>
+<li><strong>Edit</strong>: Update their information or permissions.</li>
+<li><strong>Enable or Disable</strong>: Suspend or reactivate their access.</li>
+<li><strong>WhatsApp</strong>: Contact the user.</li>
+<li><strong>Delete</strong>: Permanently remove the account.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Manage Files and Applications</strong> :
+                                    <ul>
+<li><strong>"Download Your Database"</strong>: Exports all your clinic data (patients, appointments, consultations, invoices, accounting, and pharmacy) to a single Excel file.</li>
+<li><strong>"Import Your Database"</strong>: Restores data from an Excel backup file.</li>
+<li><strong>"Download EasyMedicaLink Win64/Win32"</strong>: Downloads the Windows installer, useful for collaborating over a local network.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="admin">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Locate the administration shortcuts." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/admin-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Locate the administration shortcuts." class="d-block rounded border shadow-sm" decoding="async" height="980" loading="lazy" src="../media/guide_walkthrough_v551/admin-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Locate the administration shortcuts.</li><li>Enter the practice name.</li><li>Check the practice currency.</li></ol>
+</div>
+</div>
+<div class="guide-chapter" id="chapter-08">
+<h2>4. Appointments Module</h2>
+<p>The Appointments module, available via the icon  on the dashboard, lets clinic staff manage patient appointments efficiently.</p>
+<h3>Main Page: Appointment Management (Clinic View)</h3>
+<p>On this page, you can view, add, edit and manage all appointments for your clinic.</p>
+<ul>
+<li><strong>Appointment Booking Form</strong> : At the top of the page, this form lets you book an appointment manually in two steps:
+                                    <ul>
+<li><strong>Step 1: Patient Identity</strong>: Enter the <strong>Patient ID</strong> (which can fill in the other fields automatically if the patient already has a record), their <strong>Last name</strong>, <strong>First name</strong>, <strong>Sex</strong>, <strong>Date of birth</strong>, <strong>Phone</strong> and their <strong>Medical History</strong>. The <strong>“Next”</strong> button takes you to step 2.</li>
+<li><strong>Step 2: Appointment Details</strong>: Choose the <strong>Preferred Date</strong>, the <strong>Physician</strong> and the <strong>Preferred Time</strong> from the available slots. The <strong>“Confirm Appointment”</strong> button confirms the appointment.</li>
+</ul>
+</li>
+<li><strong>Appointment Filters</strong> : Use the search bar and date selector to filter appointments in the main table.
+                                    <ul>
+<li><strong>“Filter” Button</strong>: Applies the date filter.</li>
+<li><strong>“All” Button</strong>: Clears the filters and shows all saved appointments.</li>
+</ul>
+</li>
+<li><strong>Today's Appointments</strong> : This section lists appointments for today and provides quick access to consultations for patients who are waiting. A <strong>“Consultation”</strong> button is available for each appointment.</li>
+<li><strong>Confirmed Appointments Table</strong> : A detailed list of all saved appointments. For each entry, you can use:
+                                    <ul>
+<li><strong>“Consultation” Button</strong>: Opens the consultation form for that patient directly.</li>
+<li><strong>“Edit” Button</strong>: Opens the appointment form with its details already filled in so you can edit them.</li>
+<li><strong>“Delete” Button</strong>: Cancels the appointment after confirmation.</li>
+<li><strong>“WhatsApp” Button</strong>: Opens WhatsApp with an appointment reminder already written for the patient.</li>
+</ul>
+</li>
+<li><strong>“Today's Appointments” Button</strong>: Creates a printable PDF of today's appointment list.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="rdv">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Find the patient by ID." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/rdv-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Find the patient by ID." class="d-block rounded border shadow-sm" decoding="async" height="780" loading="lazy" src="../media/guide_walkthrough_v551/rdv-en.jpg" width="455"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Find the patient by ID.</li><li>Check or enter the surname.</li><li>Check or enter the given name.</li><li>Continue to choose the clinician, date and time.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="rdv-time">
+<h4>Appointments: choose a time slot</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Choose the appointment date." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/rdv-time-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Choose the appointment date." class="d-block rounded border shadow-sm" decoding="async" height="690" loading="lazy" src="../media/guide_walkthrough_v551/rdv-time-en.jpg" width="455"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Choose the appointment date.</li><li>Select the relevant clinician.</li><li>Choose an available time.</li><li>Review the details and save the appointment.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Role</strong> : This module is generally used by assistants and physicians.</p>
+</div>
+<div class="guide-chapter" id="chapter-09">
+<h2>5. Consultation Module</h2>
+<p>The Consultation module, available via the icon  on the dashboard, is the main tool for physicians. It lets them record all relevant information from a medical consultation.</p>
+<h3>Main Page: Recording a Consultation</h3>
+<p>This form is organized into tabs to make it easier to enter clinical and administrative information for a consultation.</p>
+<ul>
+<li><strong>“Patient Details” Tab</strong>: Enter the consulting physician's and patient's details. The "<span class="inline-code">Patient ID</span>" field is essential: when you fill it in, the patient's details (last name, first name, age, etc.) are filled in automatically if the patient already has a record.</li>
+<li><strong>“Diagnosis” Tab</strong>: Record the <span class="inline-code">Clinical signs</span>, vital signs (blood pressure , temperature , heart rate , respiratory rate ) and the physician's <span class="inline-code">Diagnosis</span>, along with general notes.</li>
+<li><strong>“Medications” Tab</strong>: Add prescribed medications from a customizable list managed by the administrator, or enter new ones. Use the "<span class="inline-code">Add</span>" and "<span class="inline-code">Remove selected</span>".</li>
+<li><strong>“Laboratory” Tab</strong>: Enter requested lab tests, using the same customizable list and add/remove controls.</li>
+<li><strong>“Radiology” Tab</strong>: Enter imaging orders, using similar add/remove controls.</li>
+<li><strong>“Certificate” Tab</strong>: Generate a range of medical certificates (illness, good health, sports participation, etc.). Choose a <span class="inline-code">Category</span> to fill in the <span class="inline-code">Content</span>, then edit it if needed. Check "<span class="inline-code">Include the certificate</span>" to include it in the final PDF.</li>
+<li><strong>“Follow-up” Tab</strong>: Shows all previous consultations for the selected patient so you can track their health over time. The "<span class="inline-code">Refresh</span>" and "<span class="inline-code">Patient History</span>" (to create a complete PDF of the patient's consultations) buttons are available.</li>
+</ul>
+<p>Use the buttons at the bottom of the page to:</p>
+<ul>
+<li><span class="inline-code">Save</span>: Save all consultation information in the system.</li>
+<li><span class="inline-code">Reset</span>: Clear all fields in the current consultation form.</li>
+<li><span class="inline-code">Prescriptions PDF</span>: Generate and download a PDF containing the prescription, laboratory and imaging orders, and the certificate (if included).</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="consult">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Enter the patient ID." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/consult-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Enter the patient ID." class="d-block rounded border shadow-sm" decoding="async" height="1294" loading="lazy" src="../media/guide_walkthrough_v551/consult-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Enter the patient ID.</li><li>Check the name on the record.</li><li>Open Consultation to enter clinical details.</li><li>Open Medications to prepare the prescription if needed.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Role</strong> : This module is mainly used by physicians.</p>
+</div>
+<div class="guide-chapter" id="chapter-10">
+<h2>Inpatient Care Module</h2>
+<p>The <strong>Inpatient Care</strong> (available via the icon ) module lets you manage patients' stays at your clinic.</p>
+<div class="guide-item">
+<div class="text-content">
+<h3>Admissions and Bed Tracking</h3>
+<p>Assign rooms and beds as you admit patients. See which spaces are occupied in real time.</p>
+</div>
+</div>
+<div class="guide-item">
+<div class="text-content">
+<h3>Daily Medical Follow-up</h3>
+<p>Record changes in the patient's condition, vital signs (temperature, blood pressure, etc.), care provided and treatments administered each day.</p>
+</div>
+</div>
+<div class="guide-item">
+<div class="text-content">
+<h3>Discharge Summary and Discharge</h3>
+<p>At the end of the stay, close the inpatient record, free up the bed and generate a full discharge summary for your records and to support billing.</p>
+<div class="my-4" data-guide-walkthrough="hosp">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Select the patient to admit." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/hosp-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Select the patient to admit." class="d-block rounded border shadow-sm" decoding="async" height="1132" loading="lazy" src="../media/guide_walkthrough_v551/hosp-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Select the patient to admit.</li><li>Open the nursing follow-up tab.</li><li>Open the physician tab for medical follow-up.</li><li>Enter the discharge date when closing the stay.</li></ol>
+</div>
+</div>
+</div>
+</div>
+<div class="guide-chapter" id="chapter-11">
+<h2>6. Patients Module</h2>
+<p>This module is accessible via the icon  on the dashboard, centralizes the management of your patient database.</p>
+<h3>Main Page: Patient List and Management</h3>
+<p>The page is divided into two main tabs:</p>
+<ul>
+<li><strong>“Add Patient” Tab</strong>: Use this form to register new patients and record their demographic and medical information:
+                                    <ul>
+<li><span class="inline-code">Patient ID</span>: A unique patient identifier, such as a national ID number.</li>
+<li><span class="inline-code">Last name</span> &amp; <span class="inline-code">First name</span>: The patient's name details.</li>
+<li><span class="inline-code">Date of birth</span>: Used to calculate the patient's age automatically.</li>
+<li><span class="inline-code">Sex</span>: Male, Female or Other.</li>
+<li><span class="inline-code">Phone</span>: The patient's contact number.</li>
+<li><span class="inline-code">Medical History</span>: Important information about the patient's medical history.</li>
+<li><strong>“Add Patient” Button</strong>: Saves the new patient record.</li>
+</ul>
+</li>
+<li><strong>“Patient List” Tab</strong>: An interactive table lists all registered patients. For each patient, you can:
+                                    <ul>
+<li><strong>“Edit” Button</strong>: Open the edit form and update the patient's information.</li>
+<li><strong>“Delete” Button</strong>: Permanently remove a patient from the database.</li>
+<li><strong>“Generate Patient Badge” Button</strong>: Creates a PDF identification badge with key patient details and a QR code.</li>
+<li><strong>“Send WhatsApp Message” Button</strong>: Opens a prefilled WhatsApp conversation so you can contact the patient quickly.</li>
+<li><strong>“New Consultation” Button</strong>: Opens a new consultation form and fills it in with that patient's details to save you time.</li>
+</ul>
+</li>
+<li>A <span class="inline-code">Generate All Patient Badges</span> button also creates a single PDF containing the badges for all your patients.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="patients">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Find the record by ID or name in the list." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/patients-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Find the record by ID or name in the list." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/patients-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Find the record by ID or name in the list.</li><li>Select Add patient to create a record.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="patient-add">
+<h4>Add a patient</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Check the new record ID." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/patient-add-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Check the new record ID." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/patient-add-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Check the new record ID.</li><li>Enter the surname and given name.</li><li>Enter the date of birth.</li><li>Review the other fields and add the available contact details.</li><li>Save the new record.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : This module is essential for administrators, assistants and physicians.</p>
+</div>
+<div class="guide-chapter" id="chapter-12">
+<h2>7. Billing Module</h2>
+<p>The Billing module, available via the icon  on the dashboard, manages the financial side of the services your clinic provides.</p>
+<h3>Main Page: Financial Management</h3>
+<p>The page has several tabs for managing your finances:</p>
+<ul>
+<li><strong>“Billing” Tab</strong>: Use it to <strong>Create an invoice</strong>.
+                                    <ul>
+<li>Select a <strong>Patient ID</strong> to fill in their details automatically.</li>
+<li>Add <strong>Services</strong> to the invoice by selecting them from a list or entering new services with their prices.</li>
+<li>The system calculates the subtotal before tax, VAT and the total including tax automatically.</li>
+<li>Click <strong>“Generate Invoice”</strong> to create and save the PDF.</li>
+</ul>
+</li>
+<li><strong>“Record a Payment” Tab</strong>: Record payments you have received.
+                                    <ul>
+<li>Enter the <strong>Payment date</strong>, the <strong>Amount</strong> and the physician's <strong>Payment method</strong>.</li>
+<li>You can link the payment to an existing <strong>Invoice number</strong> and mark the invoice as “Paid.”</li>
+<li>You can <strong>Attach Proof of Payment</strong> (image or PDF).</li>
+<li>Click <strong>“Record Payment”</strong> or <strong>“Generate Receipt”</strong> to create a PDF receipt.</li>
+</ul>
+</li>
+<li><strong>“Overall Report” Tab</strong>: Shows financial indicators including the number of invoices, total revenue including tax, total before tax, total VAT, and average amount per invoice. Filter the report by <strong>date range</strong> (start/end dates).</li>
+<li><strong>“Past Payments” Tab (History)</strong>: Lists all issued invoices and recorded payments. For each entry, you can:
+                                    <ul>
+<li><strong>“Download Invoice”</strong>: Download the invoice as a PDF.</li>
+<li><strong>“Generate Receipt”</strong>: Generate a receipt for the invoice if it is marked as paid.</li>
+<li><strong>“Download Proof”</strong>: Download the attached proof of payment.</li>
+<li><strong>"Delete"</strong>: Delete an invoice and its associated payments.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="invoice">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Enter the ID of the patient to bill." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/invoice-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Enter the ID of the patient to bill." class="d-block rounded border shadow-sm" decoding="async" height="1654" loading="lazy" src="../media/guide_walkthrough_v551/invoice-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Enter the ID of the patient to bill.</li><li>Choose the service, then check quantity and price.</li><li>Add the service to the invoice.</li><li>Review the total before saving the invoice.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="invoice-coverage">
+<h4>Add third-party coverage to an invoice</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Select third-party coverage only if an organization covers part of the invoice." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/invoice-coverage-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Select third-party coverage only if an organization covers part of the invoice." class="d-block rounded border shadow-sm" decoding="async" height="389" loading="lazy" src="../media/guide_walkthrough_v551/invoice-coverage-en.jpg" width="1225"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Select third-party coverage only if an organization covers part of the invoice.</li><li>Enter the insurer or health plan name.</li><li>Enter the amount covered.</li><li>Check the patient's share and the total before confirming.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : This module is essential for administrators, accountants and assistants.</p>
+</div>
+<div class="guide-chapter" id="chapter-13">
+<h2>8. Laboratory Module</h2>
+<p>Available via the icon  on the dashboard, this module manages patients' laboratory tests.</p>
+<h3>Main Page: Laboratory Test Management</h3>
+<p>Use this page to enter new tests and view their complete history. It has two tabs:</p>
+<ul>
+<li><strong>“New Test” Tab</strong>: Use it to <strong>Enter a new test</strong>.
+                                    <ul>
+<li>Enter the <strong>Patient ID</strong> to fill in the patient's information automatically and show tests already ordered.</li>
+<li>Enter the <strong>Test Name</strong> and <strong>Laboratory Specialist's Conclusion</strong>.</li>
+<li>The <strong>“Add Another Test”</strong> button lets you add several tests for the same patient at once.</li>
+<li>You can <strong>“Import Result PDF”</strong> from the laboratory.</li>
+<li>Click <strong>“Save Test(s)”</strong> to save. The conclusions are automatically added to the physician's notes in the patient's consultation record.</li>
+</ul>
+</li>
+<li><strong>“Test History” Tab</strong>: Lists all entered tests in a table.
+                                    <ul>
+<li>For each test, you can <strong>“Download”</strong> the result PDF if available.</li>
+<li>A <strong>“Export History”</strong> lets you download all tests in a single Excel workbook.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="bio">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Identify the patient before entering results." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/bio-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Identify the patient before entering results." class="d-block rounded border shadow-sm" decoding="async" height="1012" loading="lazy" src="../media/guide_walkthrough_v551/bio-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Identify the patient before entering results.</li><li>Find the test.</li><li>Add the test and enter the results.</li><li>Open the report, then check the results before validating them.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : This module is generally used by laboratory specialists, physicians and administrators.</p>
+</div>
+<div class="guide-chapter" id="chapter-14">
+<h2>9. Radiology Module</h2>
+<p>The Radiology module, accessible from the  icon on the dashboard, is designed specifically for managing imaging exams.</p>
+<h3>Main Page: Imaging Exam Management</h3>
+<p>Like the Laboratory module, this page has two tabs for recording and tracking imaging exams:</p>
+<ul>
+<li><strong>"New Imaging Exam" tab</strong>: Use it to <strong>enter a new imaging exam</strong>.
+                                    <ul>
+<li>Enter the <strong>Patient ID</strong> to fill in the patient’s details automatically and display imaging exams already ordered.</li>
+<li>Enter the <strong>Imaging Exam Name</strong> and <strong>Radiologist’s Conclusion</strong>.</li>
+<li>The <strong>"Add Another Imaging Exam"</strong> lets you add several imaging exams for the same patient at once.</li>
+<li>You can <strong>“Import Result PDF”</strong> from the laboratory.</li>
+<li>Click <strong>"Save Imaging Exam(s)"</strong> to save. The conclusions are also added to the physician’s comment in the patient record.</li>
+</ul>
+</li>
+<li><strong>"Imaging History" tab</strong>: Displays a table of all recorded imaging exams.
+                                    <ul>
+<li>For each imaging exam, you can <strong>“Download”</strong> the result PDF if available.</li>
+<li>A <strong>“Export History”</strong> downloads all imaging exams in a single Excel file.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="radio">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Identify the patient and enter the examination details." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/radio-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Identify the patient and enter the examination details." class="d-block rounded border shadow-sm" decoding="async" height="1229" loading="lazy" src="../media/guide_walkthrough_v551/radio-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Identify the patient and enter the examination details.</li><li>Attach a PDF if needed.</li><li>Open the history to find saved examinations.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : This module is primarily used by the radiologist, physician, and administrator.</p>
+</div>
+<div class="guide-chapter" id="chapter-15">
+<h2>10. Pharmacy &amp; Inventory Module</h2>
+<p>Available via the icon  icon on the dashboard, this module is essential for tracking your clinic’s inventory of pharmaceutical and other pharmacy products.</p>
+<h3>Main Page: Inventory Management</h3>
+<p>This page is divided into several tabs for managing inventory:</p>
+<ul>
+<li><strong>"Overview" tab</strong>: A quick dashboard showing:
+                                    <ul>
+<li>The <strong>Total Products</strong>: Total number of items in your inventory.</li>
+<li>The <strong>Low-stock alerts</strong>: Number of products below the stock alert threshold.</li>
+<li>The <strong>Expired items</strong>: List of items past their expiration date.</li>
+<li>The <strong>Recent Stock Movements</strong>: An overview of the last 10 stock entries or withdrawals.</li>
+</ul>
+</li>
+<li><strong>"Inventory" tab</strong>: A complete list of all stock items with their details (code, name, quantity, purchase and sale prices, supplier, expiration date, alert threshold, and date added) and status (In Stock, Low Stock, Out of Stock).
+                                    <ul>
+<li><strong>“Delete” Button</strong>: Removes a product from inventory.</li>
+<li><strong>"Export PDF" button</strong> and <strong>"Export Excel"</strong> button for the inventory.</li>
+</ul>
+</li>
+<li><strong>"Movements" tab</strong>: Records incoming stock (purchases) and outgoing stock (sales or use).
+                                    <ul>
+<li>Select the <strong>Product</strong>, the <strong>Movement Type</strong> and <strong>Quantity</strong>.</li>
+<li>Enter the <strong>Staff Member’s Details</strong>: Last name, first name, and phone number of the person making the stock movement.</li>
+<li>The <strong>"Save Movement"</strong> confirms the transaction.</li>
+<li>The <strong>"Movement History"</strong> table tracks all incoming and outgoing stock.</li>
+<li><strong>"Export PDF" button</strong> and <strong>"Export Excel"</strong> button for the movement history.</li>
+</ul>
+</li>
+<li><strong>"Add Product" tab</strong>: A form for adding new products to inventory or editing existing ones.
+                                    <ul>
+<li>Enter the <strong>Product code</strong>, <strong>Product name</strong>, <strong>Type</strong> &amp; <strong>Usage</strong>, <strong>Quantity</strong>.</li>
+<li>Enter the <strong>Purchase Price</strong> &amp; <strong>Sale Price</strong>, the <strong>Supplier</strong>, the <strong>Expiration date</strong> and the physician's <strong>Alert Threshold</strong>.</li>
+<li>Purchases are automatically recorded as expenses in the Accounting module.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="stock">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : In Add product, enter the product code." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/stock-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : In Add product, enter the product code." class="d-block rounded border shadow-sm" decoding="async" height="1134" loading="lazy" src="../media/guide_walkthrough_v551/stock-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>In Add product, enter the product code.</li><li>Enter the name, then check the other fields.</li><li>Enter the quantity on hand.</li><li>Review the record before saving.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : This module is primarily used by pharmacy or stockroom staff and the administrator.</p>
+</div>
+<div class="guide-chapter" id="chapter-16">
+<h2>11. Accounting Module</h2>
+<p>The Accounting module, accessible from the  icon on the dashboard, lets you manage and track all of your clinic’s financial transactions.</p>
+<h3>Main Page: Financial Dashboard</h3>
+<p>This page has several tabs for detailed financial tracking:</p>
+<ul>
+<li><strong>"Dashboard" tab</strong>: A financial overview with key indicators (total income, total expenses and net profit), monthly trend charts for income, expenses and net profit, an income breakdown by procedure type and an expense breakdown by category. A monthly filter is available.</li>
+<li><strong>"Income" tab</strong>: Records all incoming payments, optionally linking them to a patient or an invoice.</li>
+<li><strong>"Expenses" tab</strong>: Records all outgoing payments by category, with the option to attach supporting documents (invoices or receipts).</li>
+<li><strong>"Salaries &amp; Payroll" tab</strong>: Records employee salaries, calculates totals (net pay, contributions, and gross pay), and generates PDF payslips. Excel import and export are also available.</li>
+<li><strong>"Third-Party Payers / Insurance" tab</strong>: Tracks amounts expected and received from insurers or mutual insurance funds, along with the payment status.</li>
+<li><strong>"Tax Documents" tab</strong>: Stores and provides easy access to your important tax documents (returns, financial statements, etc.) in PDF format.</li>
+<li><strong>"Reports" tab</strong>: Generates custom financial reports (income and expenses) for a selected period and exports them to Excel.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="accounting">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Enter the period start date." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/accounting-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Enter the period start date." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/accounting-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Enter the period start date.</li><li>Enter the end date.</li><li>Open Income to review receipts.</li><li>Open Expenses to review spending.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : This module is primarily used by the accountant and the administrator.</p>
+</div>
+<div class="guide-chapter" id="chapter-17">
+<h2>12. Statistics Module</h2>
+<p>The Statistics module, accessible from the  icon on the dashboard, provides an in-depth look at your clinic’s performance through key indicators and charts.</p>
+<h3>Main Page: Statistics Dashboard</h3>
+<p>This page provides an interactive overview of your clinic’s activity. It includes:</p>
+<ul>
+<li><strong>Data Filters</strong> : Filter the data by a specific period (start and end dates) and by physician to focus your analysis. You can also choose which charts to display.</li>
+<li><strong>Key Performance Indicators (KPIs)</strong> : Summary figures for key metrics, including total invoices, unique patients, appointments, inventory value, total income, total expenses, and net profit.</li>
+<li><strong>Interactive Charts</strong> : Bar and pie charts illustrating different aspects of clinic activity:
+                                    <ul>
+<li>Monthly visits</li>
+<li>Total Monthly Income</li>
+<li>Patients by Sex and Age Group</li>
+<li>Monthly salaries</li>
+<li>Appointments per Physician</li>
+<li>Expenses by category</li>
+<li>Income by procedure type</li>
+<li>Top 10 Products in Stock</li>
+<li>Inventory transaction types</li>
+</ul>
+</li>
+</ul>
+<p class="alert alert-success">Each chart includes a brief written analysis to help you quickly interpret trends and distributions.</p>
+<div class="my-4" data-guide-walkthrough="report">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Select the start date for your analysis." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/report-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Select the start date for your analysis." class="d-block rounded border shadow-sm" decoding="async" height="980" loading="lazy" src="../media/guide_walkthrough_v551/report-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Select the start date for your analysis.</li><li>Select the end date.</li><li>Select the charts you want.</li><li>Select all charts at once if needed.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : This module is primarily used by the administrator and physician for monitoring and strategic analysis.</p>
+</div>
+<div class="guide-chapter" id="chapter-18">
+<h2>13. Medical AI Assistant and Synapse (Guide)</h2>
+<p>Available via the icon  icon on the dashboard, <strong>the medical assistant</strong> lets you ask questions and perform authorized analyses with a personal API key. <strong>Synapse</strong>, the floating button, is only a guide to using EasyMedicaLink.</p>
+<p class="alert alert-warning"><strong>Important</strong> : Synapse only explains how the application works and does not analyze patient records. For clinical questions, use the medical assistant. Analyzing personally identifiable data requires a personal API key and explicit authorization.</p>
+<h3>Main Page: AI Chat Interface</h3>
+<p>The assistant’s interface is designed to be intuitive and efficient, with a conversational layout.</p>
+<ul>
+<li><strong>Conversation Sidebar</strong>: Your conversation history is on the left. You can start a <strong>"New Conversation"</strong>, browse past conversations, or <strong>delete them</strong>.</li>
+<li><strong>Main Chat Window</strong>: Displays your conversation with the medical assistant. AI responses are formatted for easy reading and can be <strong>copied</strong> with one click.</li>
+<li><strong>Message Entry Area</strong>: At the bottom of the page, you can type your question, <strong>attach files</strong> such as PDF reports, Excel spreadsheets, or images, then send your request to the assistant.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="ai">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Start a new conversation." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/ai-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Start a new conversation." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/ai-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Start a new conversation.</li><li>Enter a demo question without personal data.</li><li>Send the question only if you want to query the assistant.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="ai-delete">
+<h4>Confirm deletion of a conversation</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : After selecting the conversation’s trash icon, check that you want to delete it." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/ai-delete-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : After selecting the conversation’s trash icon, check that you want to delete it." class="d-block rounded border shadow-sm" decoding="async" height="238" loading="lazy" src="../media/guide_walkthrough_v551/ai-delete-en.jpg" width="454"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>After selecting the conversation’s trash icon, check that you want to delete it.</li><li>Select Cancel to keep the conversation.</li><li>Select Delete only to confirm deletion.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="synapse">
+<h4>Find your way around EasyMedicaLink with Synapse</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Open Synapse and enter a question about using the software. Do not include patient data." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/synapse-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Open Synapse and enter a question about using the software. Do not include patient data." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/synapse-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Open Synapse and enter a question about using the software. Do not include patient data.</li><li>Select Send for help with navigation.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : This advanced module is available to the following roles: <strong>Admin</strong> and <strong>Physician</strong>.</p>
+</div>
+<div class="guide-chapter" id="chapter-19">
+<h2>14. Emergency Care Module</h2>
+<p>Use this module to record and track care in the emergency department. It includes a patient record, triage level, vital signs, procedures, prescriptions, and tests ordered.</p>
+<h3>Using the Emergency Care Record</h3>
+<ol>
+<li><strong>Patient and Triage:</strong> look up or enter the patient, then select the severity level (1 to 5) and the reason for the visit.</li>
+<li><strong>Vital Signs and Examination:</strong> record clinical observations and any procedures performed (such as oxygen therapy, IV access, or suturing).</li>
+<li><strong>Prescriptions and Tests:</strong> enter medications and, if needed, orders for laboratory tests or imaging exams.</li>
+<li><strong>Save and Follow Up:</strong> save the record, view the emergency department register, or generate the PDF provided by the module.</li>
+</ol>
+<p class="alert alert-warning"><strong>Caution:</strong> the triage level must be assigned by an authorized healthcare professional in accordance with your facility’s protocols.</p>
+<div class="my-4" data-guide-walkthrough="er">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Select the patient record." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/er-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Select the patient record." class="d-block rounded border shadow-sm" decoding="async" height="1073" loading="lazy" src="../media/guide_walkthrough_v551/er-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Select the patient record.</li><li>Enter the triage level in the form.</li><li>Open Vitals to review the measurements.</li><li>Open Decision to document the patient’s disposition.</li></ol>
+</div>
+</div>
+<div class="guide-chapter" id="chapter-20">
+<h2>15. Maternity Module</h2>
+<p>The Maternity module brings together patient information, obstetric history, clinical examination, ultrasound, and follow-up documents.</p>
+<h3>Data Entry Workflow</h3>
+<ol>
+<li><strong>Basic Information and History:</strong> select the patient and complete the pregnancy history.</li>
+<li><strong>Obstetric Examination:</strong> record maternal vital signs and examination findings.</li>
+<li><strong>Ultrasound &amp; Procedures:</strong> record ultrasound findings, monitoring results, and relevant procedures.</li>
+<li><strong>Prescriptions, Laboratory, and Radiology:</strong> enter the orders needed for follow-up.</li>
+<li><strong>Record, Certificate, and History:</strong> view attachments, documents, and saved records.</li>
+</ol>
+<div class="my-4" data-guide-walkthrough="mater">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Select the patient record." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/mater-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Select the patient record." class="d-block rounded border shadow-sm" decoding="async" height="1049" loading="lazy" src="../media/guide_walkthrough_v551/mater-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Select the patient record.</li><li>Open History to record pregnancy follow-up.</li><li>Open Examination to record the clinical examination.</li><li>Open Ultrasound &amp; Procedures to enter the report.</li></ol>
+</div>
+</div>
+<div class="guide-chapter" id="chapter-21">
+<h2>16. Waiting Room TV</h2>
+<p>This page displays the patient currently being called and the next patients in the queue. The queue updates automatically from the application and can be filtered by physician, depending on the settings.</p>
+<ol>
+<li>Open <strong>Waiting Room TV</strong> in a new tab or on a dedicated screen.</li>
+<li>If the option is available, select the relevant physician to narrow the queue shown.</li>
+<li>Check that the screen is visible from the waiting area and that the calls match the actual queue.</li>
+</ol>
+<p class="alert alert-info"><strong>Privacy:</strong> use this display only in an appropriate location and in accordance with patient data protection rules.</p>
+<div class="my-4" data-guide-walkthrough="tv">
+<h4>Illustrated steps</h4>
+<p class="text-muted">The numbered markers correspond to the steps below the image.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Enlarge screenshot : Annotated screenshot : Choose the clinician to display or keep the general queue." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/tv-en.jpg" rel="noopener noreferrer">
+<img alt="Annotated screenshot : Choose the clinician to display or keep the general queue." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/tv-en.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Demo screenshots. Select an image to enlarge it.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Choose the clinician to display or keep the general queue.</li></ol>
+</div>
+</div>
+</main></div>
+<footer><div class="frame feet"><a href="/en.html">EasyMedicalink · Sastouka Digital</a><a href="#top">Back to top ↑</a></div></footer>
+</body></html>

@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Guía de EasyMedicalink</title><meta content="Guía de EasyMedicalink: descarga, primer acceso, red local y módulos clínicos." name="description"/>
+<link href="https://easymedicalink.sastoukadigital.com/guide/es/" rel="canonical"/><link href="https://easymedicalink.sastoukadigital.com/guide/" hreflang="fr" rel="alternate"/><link href="https://easymedicalink.sastoukadigital.com/guide/en/" hreflang="en" rel="alternate"/><link href="https://easymedicalink.sastoukadigital.com/guide/es/" hreflang="es" rel="alternate"/><link href="https://easymedicalink.sastoukadigital.com/guide/" hreflang="x-default" rel="alternate"/><link href="../guide.css" rel="stylesheet"/></head>
+<body id="top"><a class="skip" href="#content">Ir al contenido</a>
+<header class="site-header"><div class="frame head"><a class="wordmark" href="/es.html"><span aria-hidden="true">✚</span> EasyMedicalink</a><nav aria-label="FR / EN / ES" class="locales"><a href="../" hreflang="fr" lang="fr">FR</a><a href="../en/" hreflang="en" lang="en">EN</a><a aria-current="page" href="../es/" hreflang="es" lang="es">ES</a></nav></div></header>
+<section class="hero"><div class="frame"><div class="eyebrow">EASYMEDICALINK · SASTOUKA DIGITAL</div><h1>Guía de uso</h1><p>Instale EasyMedicalink, configure el acceso y explore los módulos a su ritmo.</p><div class="buttons"><a class="button primary" href="/es.html#telecharger">Descargas</a><a class="button neutral" href="/es.html">Inicio del sitio</a></div></div></section>
+<div class="frame layout"><aside aria-label="En esta guía"><details class="index" open=""><summary>En esta guía</summary><nav><ol><li><a href="#chapter-01">Introducción</a></li><li><a href="#guide-premiers-pas">Descargar desde el sitio web oficial</a></li><li><a href="#chapter-03">Resumen de los módulos</a></li><li><a href="#chapter-04">1. Módulo de inicio de sesión y activación</a></li><li><a href="#guide-reseau-local">Conectar otro PC o teléfono a la red local</a></li><li><a href="#chapter-06">2. Inicio (panel principal)</a></li><li><a href="#chapter-07">3. Módulo de administración</a></li><li><a href="#chapter-08">4. Módulo de citas</a></li><li><a href="#chapter-09">5. Módulo de consultas</a></li><li><a href="#chapter-10">Módulo de hospitalización</a></li><li><a href="#chapter-11">6. Módulo de pacientes</a></li><li><a href="#chapter-12">7. Módulo de facturación</a></li><li><a href="#chapter-13">8. Módulo de análisis de laboratorio</a></li><li><a href="#chapter-14">9. Módulo de radiología</a></li><li><a href="#chapter-15">10. Módulo de farmacia y existencias</a></li><li><a href="#chapter-16">11. Módulo de contabilidad</a></li><li><a href="#chapter-17">12. Módulo de estadísticas</a></li><li><a href="#chapter-18">13. Módulo de asistente médico de IA y Synapse (guía)</a></li><li><a href="#chapter-19">14. Módulo de urgencias</a></li><li><a href="#chapter-20">15. Módulo de maternidad</a></li><li><a href="#chapter-21">16. Pantalla de sala de espera</a></li></ol></nav></details></aside>
+<main id="content"><div class="notice">Las capturas de la aplicación contienen datos de demostración. La interfaz puede variar según el sistema operativo y el archivo descargado.</div>
+<div class="guide-chapter" id="chapter-01">
+<h2>Introducción</h2>
+<p>¡Bienvenido a la guía de EasyMedicaLink! Esta aplicación está diseñada para simplificar la gestión diaria de su clínica o consultorio médico.</p>
+<p>Esta guía le acompañará <strong>paso a paso</strong> para dominar todas las funciones.</p>
+</div>
+<div class="guide-chapter" id="guide-premiers-pas">
+<h2 id="guide-site-officiel">Descargar desde el sitio web oficial</h2>
+<ol class="mt-3">
+<li>Abra el sitio oficial de Sastouka Digital. En la página de inicio, pulse el botón de descarga (« Télécharger le logiciel » en francés).</li><li>Seleccione Win64 para Windows de 64 bits, Win32 para Windows de 32 bits o Android (APK) para instalar la aplicación en un dispositivo Android.</li><li>Busque el archivo en las descargas del navegador. En Windows, si es un ZIP, extráigalo antes de abrir la aplicación. Para acceder desde un navegador a un servidor existente no hace falta instalar ningún APK ni EXE.</li>
+</ol>
+<p><a class="btn btn-sm btn-outline-secondary" href="/es.html" rel="noopener noreferrer">Abrir el sitio web oficial</a></p>
+<figure class="mx-auto mb-4">
+<a aria-label="Ampliar captura : Inicio del sitio: botón de descarga" class="eml-guide-image-link" href="../media/guide_connexion_v553/site_home_alt.png" rel="noopener noreferrer">
+<img alt="Inicio del sitio: botón de descarga" class="d-block rounded border shadow-sm" decoding="async" height="1000" loading="lazy" src="../media/guide_connexion_v553/site_home_alt.png" width="1440"/>
+</a>
+<figcaption class="mt-2">Captura del sitio web oficial.</figcaption>
+</figure>
+<figure class="mx-auto mb-4">
+<a aria-label="Ampliar captura : Opciones de descarga para Windows o Android" class="eml-guide-image-link" href="../media/guide_connexion_v553/site_download_alt.png" rel="noopener noreferrer">
+<img alt="Opciones de descarga para Windows o Android" class="d-block rounded border shadow-sm" decoding="async" height="562" loading="lazy" src="../media/guide_connexion_v553/site_download_alt.png" width="1440"/>
+</a>
+<figcaption class="mt-2">Captura del sitio web oficial.</figcaption>
+</figure>
+<p>Si no abre el sitio oficial, GitHub también enumera los archivos de Windows y Android de la versión 4.0.5. Esto no significa que dichos paquetes correspondan a la V553. <a href="https://github.com/Sastouka/EasyMedicaLinkLocale/releases/tag/v1.0.0" rel="noopener noreferrer">Ver los archivos de la versión 4.0.5 en GitHub</a></p>
+</div>
+<div class="guide-chapter" id="chapter-03">
+<h2>Resumen de los módulos</h2>
+<p>EasyMedicaLink se organiza en varios módulos, cada uno dedicado a un aspecto de la gestión de su clínica. El acceso a los módulos depende de su <strong>rol</strong> y de los <strong>permisos</strong> que conceda el administrador.</p>
+<div class="table-responsive"> <table class="module-table">
+<thead>
+<tr>
+<th>Module</th>
+<th>Función principal</th>
+<th>Roles habituales</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td> Administración</td>
+<td>Gestión de usuarios, configuración general y licencias.</td>
+<td><strong>Administración</strong></td>
+</tr>
+<tr>
+<td>Hospitalización</td>
+<td>Gestión de ingresos, seguimiento de camas, control de constantes vitales y altas.</td>
+<td>Administrador, médico, personal de enfermería</td>
+</tr>
+<tr>
+<td> Pacientes</td>
+<td>Base de datos de pacientes, tarjetas identificativas y acceso a la consulta.</td>
+<td><strong>Administración</strong>, <strong>Asistente</strong>, <strong>Médico</strong></td>
+</tr>
+<tr>
+<td> Citas</td>
+<td>Programación de citas y gestión de la sala de espera.</td>
+<td><strong>Administración</strong>, <strong>Asistente</strong>, <strong>Médico</strong></td>
+</tr>
+<tr>
+<td> Consulta</td>
+<td>Registro de consultas, recetas y certificados.</td>
+<td><strong>Médico</strong></td>
+</tr>
+<tr>
+<td> Facturación</td>
+<td>Emisión de facturas, registro de pagos e informes financieros.</td>
+<td><strong>Administración</strong>, <strong>Contable</strong>, <strong>Asistente</strong></td>
+</tr>
+<tr>
+<td> Laboratorio</td>
+<td>Gestión de análisis de laboratorio y sus resultados.</td>
+<td><strong>Especialista de laboratorio</strong>, <strong>Médico</strong>, <strong>Administración</strong></td>
+</tr>
+<tr>
+<td> Radiología</td>
+<td>Gestión de estudios de imagen y sus resultados.</td>
+<td><strong>Radiólogo</strong>, <strong>Médico</strong>, <strong>Administración</strong></td>
+</tr>
+<tr>
+<td> Farmacia e inventario</td>
+<td>Inventario de productos, movimientos de existencias y alertas.</td>
+<td><strong>Farmacéutico o encargado de almacén</strong>, <strong>Administración</strong></td>
+</tr>
+<tr>
+<td> Contabilidad</td>
+<td>Gestión de ingresos, gastos, nóminas y documentos fiscales.</td>
+<td><strong>Contable</strong>, <strong>Administración</strong></td>
+</tr>
+<tr>
+<td> Estadísticas</td>
+<td>Paneles, indicadores clave y gráficos de actividad.</td>
+<td><strong>Administración</strong>, <strong>Médico</strong></td>
+</tr>
+<tr>
+<td> Asistente de IA</td>
+<td>Asistente médico para apoyar la toma de decisiones y analizar documentos.</td>
+<td><strong>Administración</strong>, <strong>Médico</strong></td>
+</tr>
+<tr>
+<td> Urgencias</td>
+<td>Triaje, constantes vitales, intervenciones de urgencia, prescripciones, pruebas y registro.</td>
+<td>Según los permisos de la cuenta</td>
+</tr>
+<tr>
+<td> Maternidad</td>
+<td>Seguimiento del embarazo, exploración obstétrica, prescripciones, pruebas e historias clínicas.</td>
+<td>Según los permisos de la cuenta</td>
+</tr>
+<tr>
+<td> Sala de espera (TV)</td>
+<td>Visualización del paciente llamado y de la lista de espera.</td>
+<td>Según los permisos de la cuenta</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="small text-muted mt-3">Los permisos de esta tabla son orientativos. El acceso efectivo depende de los módulos activados y de los permisos de la cuenta.</p>
+</div>
+<div class="guide-chapter" id="chapter-04">
+<h2>1. Módulo de inicio de sesión y activación</h2>
+<p>Este módulo gestiona el<strong>acceso a la aplicación</strong> y la <strong>validez de su licencia</strong>.</p>
+<h3>Página de inicio de sesión</h3>
+<p>Esta es la puerta de entrada a EasyMedicaLink. Introduzca sus credenciales para acceder a la aplicación.</p>
+<div class="guide-item">
+<div class="text-content"><strong>Selección del rol</strong> : Seleccione su rol (<strong>Administración</strong>, <strong>Médico</strong>, <strong>Asistente</strong>, etc.) para esta sesión. El rol determina a qué funciones puede acceder.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Campo de correo electrónico</strong> : Introduzca la dirección de correo electrónico que registró.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Campo de contraseña</strong> : Introduzca su contraseña segura.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Botón «Iniciar sesión»</strong> : Haga clic para validar sus credenciales y acceder a la aplicación.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Enlace «Crear una cuenta»</strong> : Permite registrarse a un nuevo administrador.</div>
+</div>
+<p class="alert alert-info"><strong>Note</strong> : Para probar esta página y las siguientes desde la guía, le recomendamos iniciar sesión con una cuenta de administrador en la aplicación principal, en otra pestaña.</p>
+<div class="my-4" data-guide-walkthrough="login">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Elija su perfil de usuario." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/login-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Elija su perfil de usuario." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/login-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Elija su perfil de usuario.</li><li>Indique el correo electrónico asociado a su cuenta.</li><li>Introduzca su contraseña.</li><li>Seleccione Acceder.</li></ol>
+</div>
+<div id="guide-local-recovery">
+<h3>Recuperación de la cuenta sin correo electrónico</h3>
+<p>Administrador principal: desde el inicio, abra el menú lateral y elija «Cambiar contraseña». En la pantalla «Seguridad», abra «Código de recuperación» y confirme su contraseña actual. No necesita cambiarla.</p>
+<p>El código se muestra una sola vez. Anótelo o imprímalo y guárdelo en un lugar seguro, separado del ordenador. No lo comparta.</p>
+<p>Si olvida su contraseña, abra «Olvidé mi contraseña» en el ordenador que aloja la aplicación, elija la recuperación mediante código y defina una nueva contraseña. El código solo puede usarse una vez. Genere otro después de recuperar el acceso.</p>
+<div aria-labelledby="guide-recovery-gallery-title" class="mt-4">
+<h4 id="guide-recovery-gallery-title">Recuperación en imágenes</h4>
+<p class="text-muted">Capturas de demostración. Seleccione una imagen para ampliarla.</p>
+<figure class="mb-4 mx-auto">
+<a aria-label="Ampliar captura : 1. Generar el código de recuperación" class="eml-guide-image-link" href="../media/guide_recovery_v551/generate-es.jpg" rel="noopener noreferrer">
+<img alt="1. Generar el código de recuperación" class="img-fluid d-block rounded border shadow-sm" decoding="async" height="715" loading="lazy" src="../media/guide_recovery_v551/generate-es.jpg" width="1100"/>
+</a>
+<figcaption class="mt-2 fw-semibold">1. Generar el código de recuperación</figcaption>
+<ol class="mt-2 mb-0">
+<li>Introduzca su contraseña actual.</li><li>Seleccione Generar. Anote el código que se muestra una sola vez y guárdelo en un lugar seguro.</li>
+</ol>
+</figure>
+<figure class="mb-4 mx-auto">
+<a aria-label="Ampliar captura : 2. Recuperar la cuenta" class="eml-guide-image-link" href="../media/guide_recovery_v551/recover-es.jpg" rel="noopener noreferrer">
+<img alt="2. Recuperar la cuenta" class="img-fluid d-block rounded border shadow-sm" decoding="async" height="715" loading="lazy" src="../media/guide_recovery_v551/recover-es.jpg" width="1100"/>
+</a>
+<figcaption class="mt-2 fw-semibold">2. Recuperar la cuenta</figcaption>
+<ol class="mt-2 mb-0">
+<li>Introduzca el correo electrónico con el que inicia sesión.</li><li>Introduzca el código de recuperación que guardó.</li><li>Elija una contraseña nueva de al menos 14 caracteres.</li><li>Introduzca la misma contraseña en el campo de confirmación.</li><li>Confirme el restablecimiento.</li>
+</ol>
+</figure>
+<figure class="mb-4 mx-auto">
+<a aria-label="Ampliar captura : 3. Confirmar que se restableció la contraseña" class="eml-guide-image-link" href="../media/guide_recovery_v551/complete-es.jpg" rel="noopener noreferrer">
+<img alt="3. Confirmar que se restableció la contraseña" class="img-fluid d-block rounded border shadow-sm" decoding="async" height="715" loading="lazy" src="../media/guide_recovery_v551/complete-es.jpg" width="1100"/>
+</a>
+<figcaption class="mt-2 fw-semibold">3. Confirmar que se restableció la contraseña</figcaption>
+<ol class="mt-2 mb-0">
+<li>Compruebe el mensaje de confirmación.</li><li>Vuelva a iniciar sesión con su nueva contraseña.</li>
+</ol>
+</figure>
+</div>
+<div class="alert alert-info mt-3 mb-3"><strong>Después de recuperar la cuenta</strong><div>Tras restablecer la contraseña, el código anterior deja de funcionar. Inicie sesión con su nueva contraseña; luego genere y guarde un nuevo código en «Cambiar contraseña» → «Código de recuperación».</div></div>
+<p>Otras cuentas: si olvida su contraseña, pida al administrador de la clínica que defina una nueva desde su ficha en «Administración». El código de recuperación del administrador no sirve para otras cuentas.</p>
+<p>La recuperación mediante código solo está disponible si la función está activada en su instalación. Si no aparece el botón «Código de recuperación», no cierre sesión solo para probarlo.</p>
+</div>
+<h3>Página de registro</h3>
+<p>Esta página está destinada exclusivamente a la <strong>creación de la cuenta de administrador principal</strong> de la clínica. La dirección de correo identifica la cuenta. La recuperación local no envía correos.</p>
+<div class="guide-item">
+<div class="text-content"><strong>Campo de correo electrónico</strong> : Dirección de correo electrónico que quedará asociada a esta cuenta de administrador.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Campos de contraseña y confirmación</strong> : Elija y confirme su contraseña.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Nombre de la clínica o del consultorio</strong> : Nombre oficial de su establecimiento.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Fecha de creación de la clínica</strong> : Fecha en que se estableció la clínica.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Dirección</strong> : Dirección física de la clínica.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Teléfono</strong> : Número de contacto de la clínica.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Botón «Registrarse»</strong> : Crea su cuenta de administrador.</div>
+</div>
+<p class="alert alert-info">Configure su código de recuperación después de iniciar sesión, en cuanto la función esté disponible en su instalación.</p>
+<div class="my-4" data-guide-walkthrough="register-identity">
+<h4>1. Datos del consultorio</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Rellene sus datos y los de su consultorio." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/register-identity-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Rellene sus datos y los de su consultorio." class="d-block rounded border shadow-sm" decoding="async" height="395" loading="lazy" src="../media/guide_walkthrough_v551/register-identity-es.jpg" width="670"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Rellene sus datos y los de su consultorio.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="register-setup">
+<h4>2. Especialidad y página de inicio</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Elija la especialidad y los accesos directos de inicio." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/register-setup-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Elija la especialidad y los accesos directos de inicio." class="d-block rounded border shadow-sm" decoding="async" height="535" loading="lazy" src="../media/guide_walkthrough_v551/register-setup-es.jpg" width="670"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="2"><li>Elija la especialidad y los accesos directos de inicio.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="register-install">
+<h4>3 a 5. Contraseña y creación de la cuenta</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Elija y confirme una contraseña." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/register-install-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Elija y confirme una contraseña." class="d-block rounded border shadow-sm" decoding="async" height="334" loading="lazy" src="../media/guide_walkthrough_v551/register-install-es.jpg" width="670"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="3"><li>Elija y confirme una contraseña.</li><li>Lea y acepte las condiciones si está de acuerdo.</li><li>Seleccione Firmar e instalar para terminar.</li></ol>
+</div>
+<h3>Página de activación</h3>
+<p>Si su licencia no es válida o ha caducado, se le redirigirá automáticamente a esta página. Es necesaria para conservar el acceso completo a la aplicación.</p>
+<div class="guide-item">
+<div class="text-content"><strong>Identificador del equipo</strong> : Identificador único de su dispositivo, necesario para generar una clave de activación.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Clave (opcional)</strong> : Si el servicio de asistencia le proporcionó una clave de activación, introdúzcala aquí.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Botón «Prueba de 7 días»</strong> : Activa un periodo de prueba gratuito para conocer la aplicación.</div>
+</div>
+<div class="guide-item">
+<div class="text-content"><strong>Botones «1 mes»</strong>, <strong>«1 año»</strong>, <strong>«Ilimitado»</strong> : Permiten elegir un plan de suscripción y efectuar el pago.</div>
+</div>
+<p class="alert alert-warning"><strong>Important</strong> : El <strong>plan de prueba</strong> suele activarse automáticamente al crear una cuenta de administrador. Al terminar el periodo de prueba, deberá elegir un plan de pago para seguir utilizando la aplicación.</p>
+<div class="my-4" data-guide-walkthrough="activation-key">
+<h4>Activar con una clave, sin realizar un pago</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Abra «Tengo una clave de activación»." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/activation-key-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Abra «Tengo una clave de activación»." class="d-block rounded border shadow-sm" decoding="async" height="652" loading="lazy" src="../media/guide_walkthrough_v551/activation-key-es.jpg" width="836"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Abra «Tengo una clave de activación».</li><li>Seleccione el plan que corresponda a su clave.</li><li>Introduzca su clave de activación.</li><li>Confirme la activación. La captura no muestra ningún pago.</li></ol>
+</div>
+</div>
+<div class="guide-chapter" id="guide-reseau-local">
+<h2>Conectar otro PC o teléfono a la red local</h2>
+<p>Inicie EasyMedicaLink en el equipo principal, complete el primer inicio de sesión y termine la configuración inicial si se le solicita. Deje abierta la aplicación: mantiene activo el servidor local.</p>
+<h3 class="mt-4">1. Localizar la dirección en el equipo principal</h3>
+<p>En la pantalla de inicio de sesión del equipo principal, localice el panel de red local y copie la dirección completa, incluido el puerto. Si ya ha iniciado sesión, abra una ventana privada en el mismo equipo y use la misma dirección local: conserve el servidor y el puerto y cambie la ruta por /login. Mantenga abiertas la aplicación y su sesión actual. La dirección de la captura es un ejemplo.</p>
+<figure class="mx-auto mb-4">
+<a aria-label="Ampliar captura : 1. Localizar la dirección en el equipo principal" class="eml-guide-image-link" href="../media/guide_connexion_v553/lan-host-es.jpg" rel="noopener noreferrer">
+<img alt="1. Localizar la dirección en el equipo principal" class="d-block rounded border shadow-sm" decoding="async" height="158" loading="lazy" src="../media/guide_connexion_v553/lan-host-es.jpg" width="444"/>
+</a>
+<figcaption class="mt-2">Pantalla real de inicio de sesión con una dirección de ejemplo.</figcaption>
+</figure>
+<h3 class="mt-4">2. Conectarse desde otro PC</h3>
+<p>Conecte el segundo PC a la misma red privada (Wi-Fi o Ethernet). Pegue la dirección completa en Edge o Chrome e inicie sesión con su cuenta del servidor. Si EasyMedicaLink ya está abierto localmente en ese PC, también puede elegir la opción de cambiar de servidor local, introducir la dirección y conectarse.</p>
+<figure class="mx-auto mb-4">
+<a aria-label="Ampliar captura : 2. Conectarse desde otro PC" class="eml-guide-image-link" href="../media/guide_connexion_v553/lan-pc-es.jpg" rel="noopener noreferrer">
+<img alt="2. Conectarse desde otro PC" class="d-block rounded border shadow-sm" decoding="async" height="229" loading="lazy" src="../media/guide_connexion_v553/lan-pc-es.jpg" width="444"/>
+</a>
+<figcaption class="mt-2">Opción para cambiar de servidor en PC, con una dirección de ejemplo.</figcaption>
+</figure>
+<h3 class="mt-4">3. Conectarse desde un teléfono</h3>
+<p>Conecte el teléfono a la misma red Wi-Fi privada y abra la dirección completa en el navegador. Si usa la aplicación Android y la opción está disponible en su pantalla de inicio de sesión, también puede introducir la dirección en el selector de servidor local. Inicie sesión con su cuenta del servidor.</p>
+<figure class="mx-auto mb-4">
+<a aria-label="Ampliar captura : 3. Conectarse desde un teléfono" class="eml-guide-image-link" href="../media/guide_connexion_v553/lan-mobile-es.jpg" rel="noopener noreferrer">
+<img alt="3. Conectarse desde un teléfono" class="d-block rounded border shadow-sm" decoding="async" height="256" loading="lazy" src="../media/guide_connexion_v553/lan-mobile-es.jpg" width="348"/>
+</a>
+<figcaption class="mt-2">La misma pantalla en formato móvil, con una dirección de ejemplo.</figcaption>
+</figure>
+<h3>Si la página no se abre</h3>
+<p>Compruebe que el servidor sigue abierto, que ambos dispositivos están en la misma red privada (no en la red de invitados) y que la dirección y el puerto coinciden con los mostrados. No utilice 127.0.0.1 en el segundo dispositivo. Si Windows bloquea el acceso, pida al administrador de la red que revise el cortafuegos de la red privada. No exponga la dirección ni el puerto en Internet.</p>
+</div>
+<div class="guide-chapter" id="chapter-06">
+<h2>2. Inicio (panel principal)</h2>
+<p>Tras iniciar sesión verá la página de inicio, desde la que puede acceder a todos los módulos de la aplicación mediante iconos interactivos.</p>
+<h3>Organización de la página de inicio</h3>
+<p>La página de inicio está dividida en varias secciones principales:</p>
+<ul>
+<li><strong>Encabezado de la clínica</strong> : Muestra el nombre de la clínica (p. ej., «Clinique Horizon Baobab»), el nombre del médico conectado (p. ej., «Marième Ndiaye»), la ubicación (p. ej., «LIEU») y la fecha actual (p. ej., «12/12/2026").</li>
+<li>Los accesos directos abren los módulos permitidos para su perfil. En el teléfono, deslice horizontalmente las tarjetas de cada categoría. El botón de sol y luna del encabezado cambia el modo de visualización sin sustituir el tema de color.</li>
+<li><strong>Menú lateral</strong>: Ábralo haciendo clic en el icono de la parte superior izquierda. Incluye accesos rápidos como <strong>Cerrar sesión</strong> y <strong>Cambio de contraseña</strong>.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="home">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : En el ordenador, localice el menú de la izquierda. En el teléfono, ábralo con el botón de menú." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/home-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : En el ordenador, localice el menú de la izquierda. En el teléfono, ábralo con el botón de menú." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/home-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>En el ordenador, localice el menú de la izquierda. En el teléfono, ábralo con el botón de menú.</li><li>Abra Pacientes para localizar un expediente.</li><li>Abra Consultas para iniciar una consulta.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Sugerencia</strong> : Solo se muestran los iconos de los módulos a los que da acceso su rol, para que cada usuario vea una interfaz sencilla y pertinente.</p>
+</div>
+<div class="guide-chapter" id="chapter-07">
+<h2>3. Módulo de administración</h2>
+<p>Puede abrir este módulo mediante el icono  del panel principal. Está <strong>reservado a los administradores</strong>y da control sobre la configuración de la aplicación, los usuarios y los datos de la clínica.</p>
+<h3>Página principal: panel de administración</h3>
+<p>Esta página reúne las herramientas necesarias para gestionar EasyMedicaLink en varias secciones:</p>
+<ul>
+<li><strong>Información de la licencia</strong> : Muestra el tipo de plan vigente (<strong>Prueba</strong>, <strong>1 mes</strong>, <strong>1 año</strong>, <strong>Ilimitado</strong>) y el correo electrónico del administrador principal.</li>
+<li><strong>Configuración general de la aplicación</strong> :
+                                    <ul>
+<li>Campos para el <strong>Nombre de la clínica o del consultorio</strong>, el <strong>Nombre del médico</strong> principal, el <strong>Lugar</strong>.</li>
+<li>Selección del <strong>Tema</strong> visual de la aplicación.</li>
+<li>Configuración de la <strong>Moneda</strong> (p. ej., MAD o EUR) y del <strong>Tipo de IVA (%)</strong> predeterminados.</li>
+<li>Configuración de las <strong>Horas de inicio y fin de las citas</strong> y del<strong>Intervalo</strong> entre franjas disponibles para reservar citas en línea.</li>
+<li>Para personalizar los PDF, utilice un membrete completo: nombre de la clínica, logotipo pequeño arriba, datos de contacto en el pie y una marca de agua discreta en el centro. Importe el membrete en lugar del logotipo por separado y compruebe la vista previa.</li>
+<li><strong>Botón «Guardar la configuración»</strong> para guardar sus cambios.</li>
+</ul>
+</li>
+<li><strong>Gestión de listas de medicamentos, análisis y estudios de imagen</strong> :
+                                    <ul>
+<li>Tres campos de texto distintos permiten personalizar las listas de <strong>Medicamentos</strong>, d'<strong>Análisis de laboratorio</strong> y de <strong>Estudios de radiología</strong> que aparecen en el módulo Consultas. Escriba cada elemento en una línea nueva.</li>
+<li><strong>Botón «Guardar las listas»</strong> para guardar estas listas personalizadas.</li>
+</ul>
+</li>
+<li><strong>Acceso de los pacientes y periodos no disponibles</strong> :
+                                    <ul>
+<li>Muestra un <strong>Enlace para reservar citas</strong> único y un <strong>QR Code</strong> que puede compartir con sus pacientes para que reserven citas en línea. Puede usar el botón <strong>«Copiar enlace»</strong>.</li>
+<li>Section <strong>«Gestionar periodos no disponibles»</strong> para añadir periodos durante los que el consultorio estará cerrado, con fechas de inicio y fin y un motivo. Los pacientes no podrán reservar citas en línea en esas fechas. Se incluyen el botón <strong>«Añadir un periodo»</strong> y botones <strong>«Eliminar»</strong> para los periodos ya registrados.</li>
+</ul>
+</li>
+<li><strong>Administración de cuentas</strong> :
+                                    <ul>
+<li>Formulario <strong>«Crear una cuenta»</strong> para añadir usuarios nuevos (<strong>Médicos</strong>, <strong>Asistentes</strong>, <strong>Personal de contabilidad</strong>, <strong>Personal de laboratorio</strong>, <strong>Radiólogos</strong>, <strong>Farmacia e inventario</strong>). Defina su <strong>Apellido</strong>, <strong>Nombre</strong>, <strong>Teléfono</strong>, <strong>Rol</strong>, <strong>Contraseña</strong> y los <strong>Permisos de acceso a las páginas</strong> (módulos específicos). Puede asignar a cada asistente un <strong>Médico asignado</strong>.</li>
+<li>Tabla <strong>«Cuentas administradas»</strong> que enumera los usuarios gestionados por este administrador. Para cada usuario, puede:
+                                            <ul>
+<li><strong>Editar</strong>: Actualizar sus datos o permisos.</li>
+<li><strong>Activar o desactivar</strong>: Suspender o reactivar su acceso.</li>
+<li><strong>WhatsApp</strong>: Contactar con el usuario.</li>
+<li><strong>Eliminar</strong>: Eliminar definitivamente una cuenta.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Gestión de archivos y aplicaciones</strong> :
+                                    <ul>
+<li><strong>«Descargar su base de datos»</strong>: Exporta los datos de la clínica (pacientes, citas, consultas, facturas, contabilidad y farmacia) a un único archivo de Excel.</li>
+<li><strong>«Importar su base de datos»</strong>: Restaura los datos desde una copia de seguridad en Excel.</li>
+<li><strong>«Descargar EasyMedicaLink Win64 o Win32»</strong>: Descarga la versión instalable en Windows, útil para trabajar en equipo a través de la red local.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="admin">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Localice los accesos de administración." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/admin-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Localice los accesos de administración." class="d-block rounded border shadow-sm" decoding="async" height="980" loading="lazy" src="../media/guide_walkthrough_v551/admin-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Localice los accesos de administración.</li><li>Introduzca el nombre del consultorio.</li><li>Compruebe la moneda del consultorio.</li></ol>
+</div>
+</div>
+<div class="guide-chapter" id="chapter-08">
+<h2>4. Módulo de citas</h2>
+<p>Puede abrir el módulo Citas mediante el icono  del panel principal. Permite al personal de la clínica gestionar las citas de los pacientes.</p>
+<h3>Página principal: gestión de citas en la clínica</h3>
+<p>En esta página puede consultar, añadir, modificar y gestionar todas las citas de la clínica.</p>
+<ul>
+<li><strong>Formulario de citas</strong> : Permite registrar manualmente una nueva cita desde la parte superior de la página. El proceso consta de dos pasos:
+                                    <ul>
+<li><strong>Paso 1: identificación del paciente</strong>: Introduzca el<strong>ID del paciente</strong> (si el paciente ya está registrado, los demás campos pueden rellenarse automáticamente), su <strong>Apellido</strong>, <strong>Nombre</strong>, <strong>Sexo</strong>, <strong>Fecha de nacimiento</strong>, <strong>Teléfono</strong> y sus <strong>Antecedentes médicos</strong>. El botón <strong>«Siguiente»</strong> le lleva al paso 2.</li>
+<li><strong>Paso 2: detalles de la cita</strong>: Seleccione la <strong>Fecha deseada</strong>, el <strong>Médico</strong> y la<strong>Hora deseada</strong> entre las franjas disponibles. El botón <strong>«Confirmar la cita»</strong> valida la cita.</li>
+</ul>
+</li>
+<li><strong>Filtros de citas</strong> : Use la barra de búsqueda y el selector de fecha para filtrar las citas de la tabla principal.
+                                    <ul>
+<li><strong>Botón «Filtrar»</strong>: Aplica el filtro de fecha.</li>
+<li><strong>Botón «Todas»</strong>: Restablece los filtros y muestra todas las citas registradas.</li>
+</ul>
+</li>
+<li><strong>Citas del día</strong> : Una sección muestra las citas previstas para hoy y da acceso rápido a la consulta de los pacientes que esperan. El botón <strong>«Consulta»</strong> está disponible en cada cita.</li>
+<li><strong>Tabla de citas confirmadas</strong> : Lista detallada de todas las citas registradas. En cada entrada puede usar:
+                                    <ul>
+<li><strong>Botón «Consulta»</strong>: Abre directamente el registro de una consulta para ese paciente.</li>
+<li><strong>Botón «Editar»</strong>: Abre el formulario de la cita con sus datos para que pueda modificarla.</li>
+<li><strong>Botón «Eliminar»</strong>: Cancela la cita tras la confirmación.</li>
+<li><strong>Botón «WhatsApp»</strong>: Abre una conversación de WhatsApp con un recordatorio de cita ya redactado para el paciente.</li>
+</ul>
+</li>
+<li><strong>Botón «Citas del día»</strong>: Genera un PDF con las citas del día, listo para imprimir.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="rdv">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Busque al paciente por su identificador." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/rdv-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Busque al paciente por su identificador." class="d-block rounded border shadow-sm" decoding="async" height="780" loading="lazy" src="../media/guide_walkthrough_v551/rdv-es.jpg" width="455"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Busque al paciente por su identificador.</li><li>Compruebe o introduzca el apellido.</li><li>Compruebe o introduzca el nombre.</li><li>Continúe para elegir el profesional, la fecha y la hora.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="rdv-time">
+<h4>Citas: elegir un horario</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Elija la fecha de la cita." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/rdv-time-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Elija la fecha de la cita." class="d-block rounded border shadow-sm" decoding="async" height="690" loading="lazy" src="../media/guide_walkthrough_v551/rdv-time-es.jpg" width="455"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Elija la fecha de la cita.</li><li>Seleccione el profesional.</li><li>Elija un horario disponible.</li><li>Revise los datos y confirme la cita.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Rol</strong> : Este módulo suele utilizarlo el personal médico y de asistencia.</p>
+</div>
+<div class="guide-chapter" id="chapter-09">
+<h2>5. Módulo de consultas</h2>
+<p>Puede abrir el módulo Consultas mediante el icono  del panel principal. Es la herramienta principal del médico para registrar los datos pertinentes de una consulta.</p>
+<h3>Página principal: registro de la consulta</h3>
+<p>El formulario está organizado en pestañas para facilitar el registro de los datos clínicos y administrativos.</p>
+<ul>
+<li><strong>Pestaña «Datos básicos»</strong>: Registra los datos del médico que atiende y del paciente. El campo «<span class="inline-code">ID del paciente</span>" es esencial: si el paciente ya figura en la base de datos, al completarlo se rellenarán automáticamente su nombre, apellidos, edad y otros campos.</li>
+<li><strong>Pestaña «Diagnóstico»</strong>: Permite registrar los <span class="inline-code">Signos clínicos</span>, las constantes vitales (presión arterial , temperatura , frecuencia cardíaca , frecuencia respiratoria ) y el <span class="inline-code">Diagnóstico</span> del médico, además de observaciones generales.</li>
+<li><strong>Pestaña «Medicamentos»</strong>: Permite añadir los medicamentos prescritos desde una lista personalizable por el administrador, o introducir otros. Use los botones «<span class="inline-code">Añadir</span>" y «<span class="inline-code">Eliminar selección</span>".</li>
+<li><strong>Pestaña «Análisis»</strong>: Permite registrar los análisis de laboratorio solicitados, con una lista personalizable y controles para añadir o eliminar elementos.</li>
+<li><strong>Pestaña «Radiología»</strong>: Permite registrar los estudios de imagen prescritos con controles similares para añadir o eliminar elementos.</li>
+<li><strong>Pestaña «Certificado»</strong>: Permite generar distintos certificados médicos, por enfermedad, estado de salud o práctica deportiva, entre otros. Elija un <span class="inline-code">Categoría</span> para rellenar previamente el <span class="inline-code">Contenido</span> y edítelo si es necesario. Marque «<span class="inline-code">Incluir el certificado</span>" para incluirlo en el PDF final.</li>
+<li><strong>Pestaña «Seguimiento»</strong>: Muestra las consultas anteriores del paciente seleccionado para seguir su evolución. Están disponibles los botones «<span class="inline-code">Actualizar</span>" y «<span class="inline-code">Historial del paciente</span>" (para generar un PDF completo de las consultas del paciente).</li>
+</ul>
+<p>En la parte inferior de la página encontrará botones para:</p>
+<ul>
+<li><span class="inline-code">Guardar</span>: Guarda en el sistema toda la información de la consulta.</li>
+<li><span class="inline-code">Restablecer</span>: Borra todos los campos del formulario de la consulta actual.</li>
+<li><span class="inline-code">Prescripciones en PDF</span>: Genera y descarga un PDF con la receta, las solicitudes de análisis y estudios de imagen, y el certificado si se incluyó.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="consult">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Introduzca el identificador del paciente." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/consult-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Introduzca el identificador del paciente." class="d-block rounded border shadow-sm" decoding="async" height="1294" loading="lazy" src="../media/guide_walkthrough_v551/consult-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Introduzca el identificador del paciente.</li><li>Compruebe el nombre del expediente.</li><li>Abra Consulta para registrar los datos clínicos.</li><li>Abra Medicamentos para preparar la receta si es necesario.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Rol</strong> : Este módulo está destinado principalmente al personal médico.</p>
+</div>
+<div class="guide-chapter" id="chapter-10">
+<h2>Módulo de hospitalización</h2>
+<p>El módulo <strong>Hospitalización</strong> (accesible desde el icono ) permite gestionar las estancias de los pacientes en la clínica.</p>
+<div class="guide-item">
+<div class="text-content">
+<h3>Ingresos y seguimiento de camas</h3>
+<p>Gestione los ingresos asignando una habitación y una cama a cada paciente. Puede ver en tiempo real la ocupación del centro.</p>
+</div>
+</div>
+<div class="guide-item">
+<div class="text-content">
+<h3>Seguimiento clínico diario</h3>
+<p>Registre la evolución del paciente, sus constantes vitales (temperatura, presión arterial, etc.), los cuidados prestados y los tratamientos administrados cada día.</p>
+</div>
+</div>
+<div class="guide-item">
+<div class="text-content">
+<h3>Informe y alta</h3>
+<p>Al finalizar la estancia, cierre el episodio de hospitalización, libere la cama y genere un informe completo para el archivo y la facturación.</p>
+<div class="my-4" data-guide-walkthrough="hosp">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Seleccione al paciente que va a ingresar." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/hosp-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Seleccione al paciente que va a ingresar." class="d-block rounded border shadow-sm" decoding="async" height="1132" loading="lazy" src="../media/guide_walkthrough_v551/hosp-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Seleccione al paciente que va a ingresar.</li><li>Abra el seguimiento de enfermería.</li><li>Abra la pestaña del médico para el seguimiento clínico.</li><li>Introduzca la fecha de alta al cerrar la estancia.</li></ol>
+</div>
+</div>
+</div>
+</div>
+<div class="guide-chapter" id="chapter-11">
+<h2>6. Módulo de pacientes</h2>
+<p>Puede abrir este módulo mediante el icono  del panel principal centraliza la gestión de su base de datos de pacientes.</p>
+<h3>Página principal: lista y gestión de pacientes</h3>
+<p>La página se divide en dos pestañas:</p>
+<ul>
+<li><strong>Pestaña «Añadir paciente»</strong>: Formulario para registrar pacientes nuevos con su información demográfica y médica:
+                                    <ul>
+<li><span class="inline-code">ID del paciente</span>: Identificador único del paciente, como el número de su documento de identidad.</li>
+<li><span class="inline-code">Apellido</span> &amp; <span class="inline-code">Nombre</span>: Datos de identificación del paciente.</li>
+<li><span class="inline-code">Fecha de nacimiento</span>: Se utiliza para calcular la edad automáticamente.</li>
+<li><span class="inline-code">Sexo</span>: Masculino, femenino u otro.</li>
+<li><span class="inline-code">Teléfono</span>: Número de contacto del paciente.</li>
+<li><span class="inline-code">Antecedentes médicos</span>: Información importante del historial médico del paciente.</li>
+<li><strong>Botón «Añadir paciente»</strong>: Guarda el nuevo registro del paciente.</li>
+</ul>
+</li>
+<li><strong>Pestaña «Lista de pacientes»</strong>: Tabla interactiva de todos los pacientes registrados. Para cada paciente, puede realizar las siguientes acciones:
+                                    <ul>
+<li><strong>Botón «Editar»</strong>: Abre el formulario de edición para actualizar la información de un paciente existente.</li>
+<li><strong>Botón «Eliminar»</strong>: Elimina definitivamente al paciente de la base de datos.</li>
+<li><strong>Botón «Generar tarjeta identificativa»</strong>: Crea una tarjeta identificativa en PDF con los datos principales del paciente y un código QR.</li>
+<li><strong>Botón «Enviar mensaje por WhatsApp»</strong>: Abre una conversación de WhatsApp con un mensaje preparado para contactar rápidamente con el paciente.</li>
+<li><strong>Botón «Nueva consulta»</strong>: Abre un formulario de consulta y lo rellena con los datos del paciente.</li>
+</ul>
+</li>
+<li>Un botón <span class="inline-code">Generar todas las credenciales</span> permite crear un solo PDF con las tarjetas identificativas de todos los pacientes.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="patients">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Busque el expediente por identificador o nombre en la lista." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/patients-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Busque el expediente por identificador o nombre en la lista." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/patients-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Busque el expediente por identificador o nombre en la lista.</li><li>Seleccione Añadir paciente para crear un expediente.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="patient-add">
+<h4>Añadir un paciente</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Compruebe el identificador del nuevo expediente." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/patient-add-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Compruebe el identificador del nuevo expediente." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/patient-add-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Compruebe el identificador del nuevo expediente.</li><li>Introduzca el apellido y el nombre.</li><li>Introduzca la fecha de nacimiento.</li><li>Revise los demás campos y complete los datos de contacto disponibles.</li><li>Guarde el nuevo expediente.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : Este módulo es esencial para el administrador, el personal de asistencia y el médico.</p>
+</div>
+<div class="guide-chapter" id="chapter-12">
+<h2>7. Módulo de facturación</h2>
+<p>Puede abrir el módulo Facturación mediante el icono  del panel principal. Sirve para gestionar el aspecto financiero de los servicios prestados por la clínica.</p>
+<h3>Página principal: gestión financiera</h3>
+<p>La página se divide en varias pestañas para gestionar las finanzas:</p>
+<ul>
+<li><strong>Pestaña «Facturación»</strong>: Para <strong>Generar una factura</strong>.
+                                    <ul>
+<li>Seleccione un <strong>ID del paciente</strong> para rellenar previamente sus datos.</li>
+<li>Añada <strong>Servicios</strong> a la factura seleccionándolos de una lista o registrando servicios nuevos con su precio.</li>
+<li>El sistema calcula automáticamente el subtotal sin impuestos, el IVA y el total con impuestos.</li>
+<li>Haga clic en <strong>«Generar factura»</strong> para crear y guardar el PDF.</li>
+</ul>
+</li>
+<li><strong>Pestaña «Registrar un pago»</strong>: Permite registrar los pagos recibidos.
+                                    <ul>
+<li>Introduzca la <strong>Fecha de pago</strong>, el <strong>Importe</strong> y el <strong>Forma de pago</strong>.</li>
+<li>Puede vincular el pago a un <strong>Número de factura</strong> existente y marcar la factura como «Pagada».</li>
+<li>Puede <strong>Adjuntar un comprobante de pago</strong> (imagen o PDF).</li>
+<li>Haga clic en <strong>«Registrar pago»</strong> o <strong>«Generar recibo»</strong> para crear un recibo en PDF.</li>
+</ul>
+</li>
+<li><strong>Pestaña «Informe general»</strong>: Resume los indicadores financieros principales: número de facturas, importe total con impuestos, importe sin impuestos, IVA total e importe medio por factura. Puede filtrar el informe por <strong>periodo</strong> (fechas de inicio y fin).</li>
+<li><strong>Pestaña «Pagos anteriores» (historial)</strong>: Lista completa de todas las facturas emitidas y los pagos registrados. Para cada entrada, puede:
+                                    <ul>
+<li><strong>«Descargar factura»</strong>: Descarga la factura en PDF.</li>
+<li><strong>«Generar recibo»</strong>: Genera un recibo de la factura si está marcada como pagada.</li>
+<li><strong>«Descargar comprobante»</strong>: Descarga el comprobante de pago adjunto.</li>
+<li><strong>«Eliminar»</strong>: Elimina la factura y sus pagos asociados.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="invoice">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Introduzca el identificador del paciente que se va a facturar." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/invoice-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Introduzca el identificador del paciente que se va a facturar." class="d-block rounded border shadow-sm" decoding="async" height="1654" loading="lazy" src="../media/guide_walkthrough_v551/invoice-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Introduzca el identificador del paciente que se va a facturar.</li><li>Elija la prestación y compruebe la cantidad y el precio.</li><li>Añada la prestación a la factura.</li><li>Revise el total antes de confirmar la factura.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="invoice-coverage">
+<h4>Añadir cobertura de terceros a una factura</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Marque cobertura de terceros solo si un organismo cubre parte de la factura." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/invoice-coverage-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Marque cobertura de terceros solo si un organismo cubre parte de la factura." class="d-block rounded border shadow-sm" decoding="async" height="389" loading="lazy" src="../media/guide_walkthrough_v551/invoice-coverage-es.jpg" width="1225"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Marque cobertura de terceros solo si un organismo cubre parte de la factura.</li><li>Introduzca el nombre de la aseguradora o mutua.</li><li>Introduzca el importe cubierto.</li><li>Compruebe la parte del paciente y el total antes de confirmar.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : Este módulo es esencial para la administración, contabilidad y el personal de asistencia.</p>
+</div>
+<div class="guide-chapter" id="chapter-13">
+<h2>8. Módulo de análisis de laboratorio</h2>
+<p>Puede acceder a este módulo mediante el icono  del panel principal. Está destinado a gestionar los análisis de laboratorio de los pacientes.</p>
+<h3>Página principal: gestión de análisis de laboratorio</h3>
+<p>La página permite registrar análisis nuevos y consultar el historial completo. Está organizada en dos pestañas:</p>
+<ul>
+<li><strong>Pestaña «Nuevo análisis»</strong>: Para <strong>Registrar un nuevo análisis</strong>.
+                                    <ul>
+<li>Introduzca el<strong>ID del paciente</strong> para rellenar sus datos automáticamente y mostrar los análisis ya prescritos.</li>
+<li>Introduzca el <strong>Nombre del análisis</strong> y <strong>Conclusión del laboratorio</strong>.</li>
+<li>El botón <strong>«Añadir otro análisis»</strong> permite añadir varios análisis para el mismo paciente de una sola vez.</li>
+<li>Puede <strong>«Importar resultado en PDF»</strong> del laboratorio.</li>
+<li>Haga clic en <strong>«Guardar análisis»</strong> para guardar. Las conclusiones se añaden automáticamente a las observaciones del médico en la historia clínica del paciente.</li>
+</ul>
+</li>
+<li><strong>Pestaña «Historial de análisis»</strong>: Muestra una tabla de todos los análisis registrados.
+                                    <ul>
+<li>Para cada análisis, puede <strong>«Descargar»</strong> el resultado en PDF, si está disponible.</li>
+<li>Un botón <strong>«Exportar historial»</strong> permite descargar todos los análisis en un único archivo de Excel.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="bio">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Identifique al paciente antes de registrar los resultados." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/bio-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Identifique al paciente antes de registrar los resultados." class="d-block rounded border shadow-sm" decoding="async" height="1012" loading="lazy" src="../media/guide_walkthrough_v551/bio-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Identifique al paciente antes de registrar los resultados.</li><li>Busque el análisis.</li><li>Añada el análisis e introduzca los resultados.</li><li>Abra el informe y revise los resultados antes de validarlos.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : Este módulo suele estar destinado al personal de laboratorio, al médico y al administrador.</p>
+</div>
+<div class="guide-chapter" id="chapter-14">
+<h2>9. Módulo de radiología</h2>
+<p>Puede abrir el módulo Radiología mediante el icono  del panel principal. Está diseñado para gestionar los estudios de imagen.</p>
+<h3>Página principal: gestión de estudios de imagen</h3>
+<p>Al igual que el módulo de laboratorio, esta página permite registrar y hacer el seguimiento de los estudios de imagen en dos pestañas:</p>
+<ul>
+<li><strong>Pestaña «Nuevo estudio de imagen»</strong>: Para <strong>Registrar un nuevo estudio de imagen</strong>.
+                                    <ul>
+<li>Introduzca el<strong>ID del paciente</strong> para rellenar sus datos automáticamente y mostrar los estudios de imagen ya prescritos.</li>
+<li>Introduzca el <strong>Nombre del estudio de imagen</strong> y <strong>Conclusión del radiólogo</strong>.</li>
+<li>El botón <strong>«Añadir otro estudio de imagen»</strong> permite añadir varios estudios de imagen para el mismo paciente de una sola vez.</li>
+<li>Puede <strong>«Importar resultado en PDF»</strong> del laboratorio.</li>
+<li>Haga clic en <strong>«Guardar estudios de imagen»</strong> para guardar. Las conclusiones también se incorporan a las observaciones del médico en la historia del paciente.</li>
+</ul>
+</li>
+<li><strong>Pestaña «Historial de radiología»</strong>: Muestra una tabla de todos los estudios de imagen registrados.
+                                    <ul>
+<li>Para cada estudio de imagen, puede <strong>«Descargar»</strong> el resultado en PDF, si está disponible.</li>
+<li>Un botón <strong>«Exportar historial»</strong> permite descargar todos los estudios de imagen en un único archivo de Excel.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="radio">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Identifique al paciente e introduzca los datos del examen." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/radio-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Identifique al paciente e introduzca los datos del examen." class="d-block rounded border shadow-sm" decoding="async" height="1229" loading="lazy" src="../media/guide_walkthrough_v551/radio-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Identifique al paciente e introduzca los datos del examen.</li><li>Adjunte un PDF si es necesario.</li><li>Abra el historial para consultar los exámenes guardados.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : Este módulo lo usan principalmente el radiólogo, el médico y el administrador.</p>
+</div>
+<div class="guide-chapter" id="chapter-15">
+<h2>10. Módulo de farmacia y existencias</h2>
+<p>Puede acceder a este módulo mediante el icono  del panel principal. Este módulo es esencial para controlar el inventario de productos farmacéuticos y parafarmacéuticos de la clínica.</p>
+<h3>Página principal: gestión de existencias</h3>
+<p>La página se divide en varias pestañas:</p>
+<ul>
+<li><strong>Pestaña «Resumen»</strong>: Panel que muestra:
+                                    <ul>
+<li>El <strong>Total de productos</strong>: Número total de artículos en el inventario.</li>
+<li>Los <strong>Avisos de existencias bajas</strong>: Número de productos con existencias por debajo del umbral de alerta.</li>
+<li>Los <strong>Productos caducados</strong>: Lista de artículos cuya fecha de caducidad ya pasó.</li>
+<li>Los <strong>Últimos movimientos</strong>: Resumen de las últimas 10 entradas o salidas de existencias.</li>
+</ul>
+</li>
+<li><strong>Pestaña «Inventario»</strong>: Lista completa de todos los productos en existencias, con su código, nombre, cantidad, precio de compra y venta, proveedor, fecha de caducidad, umbral de alerta, fecha de registro y estado (Disponible, Existencias bajas, Agotado).
+                                    <ul>
+<li><strong>Botón «Eliminar»</strong>: Retira un producto del inventario.</li>
+<li><strong>Botones «Exportar a PDF»</strong> y <strong>«Exportar a Excel»</strong> para el inventario.</li>
+</ul>
+</li>
+<li><strong>Pestaña «Movimientos»</strong>: Permite registrar entradas (compras) y salidas (ventas o consumo) de productos.
+                                    <ul>
+<li>Seleccione el <strong>Producto</strong>, el <strong>Tipo de movimiento</strong> y <strong>Cantidad</strong>.</li>
+<li>Indique los <strong>Datos de la persona responsable</strong>: Apellidos, nombre y teléfono de la persona que realiza el movimiento.</li>
+<li>El botón <strong>«Registrar movimiento»</strong> valida la operación.</li>
+<li>Una tabla <strong>«Historial de movimientos»</strong> recoge todas las entradas y salidas.</li>
+<li><strong>Botones «Exportar a PDF»</strong> y <strong>«Exportar a Excel»</strong> para el historial de movimientos.</li>
+</ul>
+</li>
+<li><strong>Pestaña «Añadir producto»</strong>: Formulario para añadir productos nuevos al inventario o modificar los existentes.
+                                    <ul>
+<li>Introduzca el <strong>Código de producto</strong>, <strong>Nombre del producto</strong>, <strong>Tipo</strong> &amp; <strong>Uso</strong>, <strong>Cantidad</strong>.</li>
+<li>Indique los <strong>Precio de compra</strong> &amp; <strong>de venta</strong>, el <strong>Proveedor</strong>, la <strong>Fecha de caducidad</strong> y el <strong>Umbral de alerta</strong>.</li>
+<li>Las compras se registran automáticamente como gastos en la contabilidad.</li>
+</ul>
+</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="stock">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : En Añadir producto, introduzca la referencia." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/stock-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : En Añadir producto, introduzca la referencia." class="d-block rounded border shadow-sm" decoding="async" height="1134" loading="lazy" src="../media/guide_walkthrough_v551/stock-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>En Añadir producto, introduzca la referencia.</li><li>Introduzca el nombre y compruebe los demás campos.</li><li>Introduzca la cantidad disponible.</li><li>Revise la ficha antes de guardarla.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : Este módulo lo usan principalmente el personal de farmacia o almacén y el administrador.</p>
+</div>
+<div class="guide-chapter" id="chapter-16">
+<h2>11. Módulo de contabilidad</h2>
+<p>Puede abrir el módulo Contabilidad mediante el icono  del panel principal. Permite gestionar y hacer el seguimiento de todas las operaciones financieras de la clínica.</p>
+<h3>Página principal: panel financiero</h3>
+<p>Esta página está organizada en varias pestañas para el seguimiento financiero:</p>
+<ul>
+<li><strong>Pestaña «Panel»</strong>: Resumen de ingresos, gastos y beneficio neto, con gráficos de evolución mensual, desglose de ingresos por tipo de servicio y desglose de gastos por categoría. Puede filtrar por mes.</li>
+<li><strong>Pestaña «Ingresos»</strong>: Registra las entradas de dinero. Puede vincularlas a un paciente o una factura.</li>
+<li><strong>Pestaña «Gastos»</strong>: Registra las salidas de dinero por categoría y permite adjuntar justificantes, como facturas o recibos.</li>
+<li><strong>Pestaña «Salarios y nóminas»</strong>: Registra los salarios, calcula importes netos, cotizaciones e importes brutos, y genera nóminas en PDF. También permite importar y exportar datos en Excel.</li>
+<li><strong>Pestaña «Pagos de terceros y seguros»</strong>: Permite conciliar los importes esperados y recibidos de aseguradoras o mutualidades y controlar su estado de pago.</li>
+<li><strong>Pestaña «Documentos fiscales»</strong>: Permite archivar y consultar fácilmente documentos fiscales importantes en PDF, como declaraciones y balances.</li>
+<li><strong>Pestaña «Informes»</strong>: Permite generar informes personalizados de ingresos y gastos para un periodo determinado y exportarlos a Excel.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="accounting">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Indique la fecha inicial del período." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/accounting-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Indique la fecha inicial del período." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/accounting-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Indique la fecha inicial del período.</li><li>Indique la fecha final.</li><li>Abra Ingresos para consultar los cobros.</li><li>Abra Gastos para consultar los desembolsos.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : Este módulo lo usan principalmente el personal de contabilidad y el administrador.</p>
+</div>
+<div class="guide-chapter" id="chapter-17">
+<h2>12. Módulo de estadísticas</h2>
+<p>Puede abrir el módulo Estadísticas mediante el icono  del panel principal. Ofrece un análisis detallado del rendimiento de la clínica mediante indicadores clave y gráficos.</p>
+<h3>Página principal: panel de estadísticas</h3>
+<p>Esta página muestra un resumen dinámico de la actividad de la clínica e incluye:</p>
+<ul>
+<li><strong>Filtros de datos</strong> : Puede filtrar los datos mostrados por un periodo (fechas de inicio y fin) y por médico, y elegir los gráficos que desea ver.</li>
+<li><strong>Indicadores clave de rendimiento (KPI)</strong> : Resumen de los indicadores principales, como el número de facturas, pacientes distintos y citas, el valor del inventario, los ingresos, los gastos y el beneficio neto.</li>
+<li><strong>Gráficos dinámicos</strong> : Gráficos de barras y circulares que ilustran distintos aspectos de su actividad:
+                                    <ul>
+<li>Consultas mensuales</li>
+<li>Ingresos mensuales totales</li>
+<li>Distribución de pacientes por sexo y grupo de edad</li>
+<li>Salarios mensuales</li>
+<li>Número de citas por médico</li>
+<li>Gastos por categoría</li>
+<li>Ingresos por tipo de prestación</li>
+<li>Los 10 productos con más existencias</li>
+<li>Tipos de movimientos de inventario</li>
+</ul>
+</li>
+</ul>
+<p class="alert alert-success">Cada gráfico incluye un breve análisis para interpretar las tendencias y las distribuciones.</p>
+<div class="my-4" data-guide-walkthrough="report">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Seleccione la fecha inicial del análisis." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/report-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Seleccione la fecha inicial del análisis." class="d-block rounded border shadow-sm" decoding="async" height="980" loading="lazy" src="../media/guide_walkthrough_v551/report-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Seleccione la fecha inicial del análisis.</li><li>Seleccione la fecha final.</li><li>Marque los gráficos que desea.</li><li>Si lo necesita, seleccione todos los gráficos de una vez.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : Este módulo lo usan principalmente el administrador y el médico para el seguimiento y el análisis estratégico.</p>
+</div>
+<div class="guide-chapter" id="chapter-18">
+<h2>13. Módulo de asistente médico de IA y Synapse (guía)</h2>
+<p>Puede acceder a este módulo mediante el icono  del panel principal, <strong>el asistente médico</strong> permite hacer preguntas y realizar análisis autorizados con una clave de API personal. <strong>Synapse</strong>, el botón flotante, solo sirve como guía de uso de EasyMedicaLink.</p>
+<p class="alert alert-warning"><strong>Important</strong> : Synapse solo explica el funcionamiento de la aplicación y no analiza ninguna historia clínica. Para preguntas clínicas, use el asistente médico; para analizar datos que identifiquen a pacientes se requiere una clave de API personal y una autorización expresa.</p>
+<h3>Página principal: interfaz de conversación</h3>
+<p>La interfaz del asistente está diseñada para facilitar el diálogo.</p>
+<ul>
+<li><strong>Barra lateral de conversaciones</strong>: A la izquierda encontrará el historial de conversaciones. Puede iniciar una <strong>«Nueva conversación»</strong>, recorrer las conversaciones anteriores o <strong>eliminarlas</strong>.</li>
+<li><strong>Ventana principal de conversación</strong>: Muestra el diálogo con el asistente médico. Las respuestas de la IA tienen un formato fácil de leer y se pueden <strong>copiar</strong> con un solo clic.</li>
+<li><strong>Zona de entrada</strong>: En la parte inferior de la página puede escribir su pregunta, <strong>adjuntar archivos</strong>, como informes PDF, hojas de cálculo Excel o imágenes, y luego enviar su consulta al asistente.</li>
+</ul>
+<div class="my-4" data-guide-walkthrough="ai">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Inicie una nueva conversación." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/ai-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Inicie una nueva conversación." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/ai-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Inicie una nueva conversación.</li><li>Introduzca una pregunta de demostración sin datos personales.</li><li>Envíe la pregunta solo si desea consultar al asistente.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="ai-delete">
+<h4>Confirmar la eliminación de una conversación</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Tras seleccionar la papelera de la conversación, confirme que desea eliminarla." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/ai-delete-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Tras seleccionar la papelera de la conversación, confirme que desea eliminarla." class="d-block rounded border shadow-sm" decoding="async" height="238" loading="lazy" src="../media/guide_walkthrough_v551/ai-delete-es.jpg" width="454"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Tras seleccionar la papelera de la conversación, confirme que desea eliminarla.</li><li>Seleccione Cancelar para conservar la conversación.</li><li>Seleccione Eliminar solo para confirmar la eliminación.</li></ol>
+</div>
+<div class="my-4" data-guide-walkthrough="synapse">
+<h4>Orientarse en EasyMedicaLink con Synapse</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Abra Synapse y escriba una pregunta sobre el uso del programa. No incluya datos de pacientes." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/synapse-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Abra Synapse y escriba una pregunta sobre el uso del programa. No incluya datos de pacientes." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/synapse-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Abra Synapse y escriba una pregunta sobre el uso del programa. No incluya datos de pacientes.</li><li>Seleccione Enviar para pedir ayuda de navegación.</li></ol>
+</div>
+<p class="alert alert-info"><strong>Roles</strong> : Este módulo avanzado está disponible para los roles <strong>Administración</strong> y <strong>Médico</strong>.</p>
+</div>
+<div class="guide-chapter" id="chapter-19">
+<h2>14. Módulo de urgencias</h2>
+<p>Este módulo registra y permite dar seguimiento a la atención en urgencias. Incluye la ficha del paciente, el nivel de triaje, las constantes vitales, los procedimientos, las prescripciones y las pruebas solicitadas.</p>
+<h3>Uso del registro de urgencias</h3>
+<ol>
+<li><strong>Paciente y triaje:</strong> busque al paciente o introduzca sus datos y seleccione el nivel de gravedad (del 1 al 5) y el motivo de la consulta.</li>
+<li><strong>Constantes vitales y exploración:</strong> registre las observaciones clínicas y los procedimientos realizados, como oxigenoterapia, acceso venoso o sutura.</li>
+<li><strong>Prescripciones y pruebas:</strong> complete los datos de los medicamentos y, si procede, las solicitudes de análisis de laboratorio y de estudios de imagen.</li>
+<li><strong>Validación y seguimiento:</strong> guarde el registro, consulte el registro de urgencias o genere el PDF que ofrece el módulo.</li>
+</ol>
+<p class="alert alert-warning"><strong>Atención:</strong> el nivel de triaje debe asignarlo un profesional autorizado según los protocolos de su establecimiento.</p>
+<div class="my-4" data-guide-walkthrough="er">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Seleccione el expediente del paciente." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/er-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Seleccione el expediente del paciente." class="d-block rounded border shadow-sm" decoding="async" height="1073" loading="lazy" src="../media/guide_walkthrough_v551/er-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Seleccione el expediente del paciente.</li><li>Indique el nivel de triaje en el formulario.</li><li>Abra Constantes para revisar las mediciones.</li><li>Abra Decisión para documentar la derivación del paciente.</li></ol>
+</div>
+</div>
+<div class="guide-chapter" id="chapter-20">
+<h2>15. Módulo de maternidad</h2>
+<p>El módulo Maternidad reúne los datos de la paciente, la historia obstétrica, la exploración clínica, la ecografía y los documentos de seguimiento.</p>
+<h3>Pasos del registro</h3>
+<ol>
+<li><strong>Datos básicos y anamnesis:</strong> seleccione a la paciente y complete los antecedentes del embarazo.</li>
+<li><strong>Exploración obstétrica:</strong> introduzca las constantes vitales maternas y los resultados de la exploración.</li>
+<li><strong>Ecografía y procedimientos:</strong> registre los resultados de la ecografía, la monitorización y las intervenciones pertinentes.</li>
+<li><strong>Prescripciones, análisis y estudios de imagen:</strong> complete las solicitudes según las necesidades del seguimiento.</li>
+<li><strong>Historia, certificado e historial:</strong> consulte los adjuntos, documentos y registros guardados.</li>
+</ol>
+<div class="my-4" data-guide-walkthrough="mater">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Seleccione el expediente de la paciente." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/mater-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Seleccione el expediente de la paciente." class="d-block rounded border shadow-sm" decoding="async" height="1105" loading="lazy" src="../media/guide_walkthrough_v551/mater-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Seleccione el expediente de la paciente.</li><li>Abra Anamnesis para completar el seguimiento del embarazo.</li><li>Abra Examen para registrar la exploración clínica.</li><li>Abra Ecografía y procedimientos para registrar el informe.</li></ol>
+</div>
+</div>
+<div class="guide-chapter" id="chapter-21">
+<h2>16. Pantalla de sala de espera</h2>
+<p>Esta página muestra en una pantalla al paciente llamado y a los siguientes pacientes en espera. La lista se actualiza automáticamente desde la aplicación y puede filtrarse por médico, según la configuración.</p>
+<ol>
+<li>Abra <strong>Sala de espera (TV)</strong> en una pestaña nueva o en una pantalla dedicada.</li>
+<li>Si está disponible, seleccione al médico correspondiente para limitar la lista que se muestra.</li>
+<li>Compruebe que la pantalla sea visible desde la sala de espera y que las llamadas coincidan con la lista real.</li>
+</ol>
+<p class="alert alert-info"><strong>Privacidad:</strong> use esta pantalla únicamente en un espacio adecuado y de conformidad con las normas de protección de datos de los pacientes.</p>
+<div class="my-4" data-guide-walkthrough="tv">
+<h4>Pasos ilustrados</h4>
+<p class="text-muted">Los números corresponden a los pasos bajo la imagen.</p>
+<figure class="mx-auto mb-3">
+<a aria-label="Ampliar captura : Captura anotada : Elija el profesional que desea mostrar o conserve la fila general." class="eml-guide-image-link" href="../media/guide_walkthrough_v551/tv-es.jpg" rel="noopener noreferrer">
+<img alt="Captura anotada : Elija el profesional que desea mostrar o conserve la fila general." class="d-block rounded border shadow-sm" decoding="async" height="990" loading="lazy" src="../media/guide_walkthrough_v551/tv-es.jpg" width="1440"/>
+</a>
+<figcaption class="mt-2">Capturas de demostración. Seleccione una imagen para ampliarla.</figcaption>
+</figure>
+<ol class="mt-2 mb-3" start="1"><li>Elija el profesional que desea mostrar o conserve la fila general.</li></ol>
+</div>
+</div>
+</main></div>
+<footer><div class="frame feet"><a href="/es.html">EasyMedicalink · Sastouka Digital</a><a href="#top">Volver arriba ↑</a></div></footer>
+</body></html>

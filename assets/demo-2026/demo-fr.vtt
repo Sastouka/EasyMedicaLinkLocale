@@ -1,0 +1,204 @@
+WEBVTT
+
+00:00:00.650 --> 00:00:08.849
+À Dakar, comme dans beaucoup de cabinets et de
+cliniques, les équipes n’ont pas toutes besoin
+des mêmes informations.
+
+00:00:08.929 --> 00:00:15.999
+Suivons une journée de démonstration avec
+EasyMedicalink, du téléchargement au suivi de
+l’activité.
+
+00:00:16.079 --> 00:00:21.330
+Tous les noms et dossiers présentés sont des
+données de démonstration.
+
+00:00:22.710 --> 00:00:28.022
+Sur le site officiel, cliquez sur « Télécharger
+le logiciel ».
+
+00:00:28.102 --> 00:00:36.215
+Les choix Windows 64 bits, Windows 32 bits et
+Android s’affichent. Choisissez celui de votre
+appareil.
+
+00:00:36.295 --> 00:00:42.518
+Sur Windows, extrayez l’archive dans un dossier,
+puis ouvrez l’application.
+
+00:00:42.598 --> 00:00:48.960
+Nous passons ensuite à la prise en main dans
+notre clinique de démonstration.
+
+00:00:50.340 --> 00:00:55.331
+Sur l’écran de connexion, choisissez « Créer un
+compte ».
+
+00:00:55.411 --> 00:01:03.501
+Renseignez votre identité professionnelle,
+l’adresse de connexion, le nom et la ville de la
+clinique.
+
+00:01:03.581 --> 00:01:11.953
+Sélectionnez la spécialité et les modules à
+afficher. Choisissez un mot de passe robuste et
+confirmez-le.
+
+00:01:12.033 --> 00:01:19.700
+Lisez le contrat, puis validez si vous
+l’acceptez. Vous pouvez maintenant ouvrir votre
+session.
+
+00:01:21.080 --> 00:01:29.918
+Saisissez l’adresse de votre compte, puis le mot
+de passe. Ici, nous utilisons un compte de
+démonstration.
+
+00:01:29.998 --> 00:01:35.667
+Une fois la connexion établie, vous arrivez au
+tableau de bord.
+
+00:01:35.747 --> 00:01:42.890
+Pour les exercices, utilisez un espace d’essai,
+pas les dossiers de votre clinique.
+
+00:01:44.270 --> 00:01:50.195
+Après la connexion, ouvrez « Sécurité » et
+choisissez « Code de secours ».
+
+00:01:50.275 --> 00:01:56.943
+Confirmez votre mot de passe, puis créez le
+code. Il n’est affiché qu’une seule fois.
+
+00:01:57.023 --> 00:02:05.580
+Nous l’avons masqué dans cette vidéo. Gardez-le
+en lieu sûr, à part de votre mot de passe. Ne le
+partagez jamais.
+
+00:02:06.960 --> 00:02:13.972
+Le tableau de bord donne accès aux patients, aux
+rendez-vous et aux consultations.
+
+00:02:14.052 --> 00:02:21.138
+Les analyses, l’imagerie et la pharmacie sont
+regroupées dans « Examens et soins ».
+
+00:02:21.218 --> 00:02:29.400
+Le menu de gauche permet de changer de page.
+Ouvrez le Guide pour retrouver les étapes
+illustrées.
+
+00:02:30.780 --> 00:02:36.760
+Connectez-vous sur l’appareil qui héberge
+l’application. Laissez EasyMedicalink ouvert.
+
+00:02:36.840 --> 00:02:42.226
+Relevez l’adresse locale complète, y compris le
+numéro après les deux-points.
+
+00:02:42.306 --> 00:02:49.475
+Sur un autre ordinateur ou téléphone du même
+réseau privé, ouvrez le navigateur et saisissez
+cette adresse.
+
+00:02:49.555 --> 00:02:55.060
+N’utilisez pas l’adresse de démonstration
+affichée ici sur votre propre réseau.
+
+00:02:56.440 --> 00:03:03.402
+Dans « Patients », ouvrez « Ajouter patient »
+pour créer un dossier.
+
+00:03:03.482 --> 00:03:12.735
+Saisissez le nom, le prénom, la date de
+naissance et les coordonnées de démonstration.
+Validez.
+
+00:03:12.815 --> 00:03:23.340
+Revenez à la liste et recherchez Sarr. Vous
+devez retrouver Fatou et vérifier que la saisie
+a été enregistrée.
+
+00:03:24.720 --> 00:03:33.655
+Dans « Rendez-vous », ouvrez le formulaire
+d’ajout et identifiez le patient.
+
+00:03:33.735 --> 00:03:45.246
+Passez à la planification, choisissez un horaire
+disponible et vérifiez le créneau avant de
+confirmer.
+
+00:03:45.326 --> 00:03:56.440
+Revenez au planning : l’équipe d’accueil y
+retrouve les rendez-vous avant d’orienter les
+patients.
+
+00:03:57.820 --> 00:04:06.281
+Dans « Consultation », ouvrez « Médicaments ».
+Saisissez un libellé de formation, puis cliquez
+sur « + ».
+
+00:04:06.361 --> 00:04:13.896
+La ligne apparaît. Les onglets « Analyses » et «
+Radiologies » séparent les autres demandes.
+
+00:04:13.976 --> 00:04:23.860
+Dans le formulaire, « Prescriptions PDF » permet
+de vérifier le document généré. Ce libellé ne
+correspond à aucun traitement.
+
+00:04:25.240 --> 00:04:31.947
+Dans « Administration », ouvrez les réglages du
+papier à en-tête.
+
+00:04:32.027 --> 00:04:38.395
+Importez votre page A4 complète, pas le fichier
+du logo seul.
+
+00:04:38.475 --> 00:04:47.558
+Le nom et le petit logo sont en haut, les
+coordonnées en bas et le filigrane léger au
+centre.
+
+00:04:47.638 --> 00:04:57.060
+Enregistrez et générez une ordonnance de
+démonstration. Vérifiez que tout le texte reste
+lisible.
+
+00:04:58.440 --> 00:05:04.722
+« Biologie » et « Radiologie » ont chacun leurs
+propres écrans.
+
+00:05:04.802 --> 00:05:14.021
+Depuis le menu, ouvrez « Biologie », repérez les
+champs de recherche, puis passez à « Radiologie
+».
+
+00:05:14.101 --> 00:05:21.280
+À chaque étape, vérifiez le nom affiché avant
+d’enregistrer ou d’exporter.
+
+00:05:22.660 --> 00:05:29.341
+Le menu donne aussi accès aux pages de suivi.
+Ouvrez le Guide pour former une nouvelle
+personne.
+
+00:05:29.421 --> 00:05:36.955
+Choisissez un parcours à reproduire dans
+l’espace de démonstration. Commencez par une
+fiche ou un rendez-vous.
+
+00:05:37.035 --> 00:05:44.020
+Vérifiez ce qui apparaît à l’écran. L’objectif
+est que l’équipe puisse refaire seule le geste
+montré.
+
+00:05:45.400 --> 00:05:53.115
+Ouvrez l’application, créez une fiche de
+démonstration, puis planifiez un rendez-vous.
+
+00:05:53.195 --> 00:06:01.450
+Rendez-vous sur le site officiel
+d’EasyMedicalink et choisissez la version de
+votre appareil.
