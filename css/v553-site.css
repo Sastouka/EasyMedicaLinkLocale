@@ -1,0 +1,160 @@
+/* EasyMedicaLink: shared presentation for the public site, inspired by the current app. */
+:root {
+  --eml-navy:#0b213d; --eml-deeper:#07182d; --eml-panel:#102e4a;
+  --eml-cyan:#46c9de; --eml-accent:#159bb0; --eml-link:#086079;
+  --eml-ink:#102e4a; --eml-muted:#3a576c; --eml-line:#bfd9e7;
+  --eml-pearl:#f8fcff; --eml-paper:#edf7fc; --eml-white:#fff;
+  --eml-focus:#007895; --eml-shadow:0 12px 28px #0c355312;
+  --eml-night:radial-gradient(ellipse at 83% 12%,#16647a80,transparent 55%),linear-gradient(126deg,#081b34,#102e4a 67%,#16455d);
+  --eml-card:linear-gradient(147deg,#fff 25%,#eef8fd);
+  --navy:#0b213d; --blue:#0c748e; --teal:#159bb0; --ink:#102e4a;
+  --muted:#3a576c; --line:#c9dfeb; --light:#edf7fc;
+}
+body.eml-site-v553 {
+  background:linear-gradient(160deg,#fff 35%,#f0f8fc); color:var(--eml-ink);
+  font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+.eml-site-v553 :is(h1,h2,h3,h4) {letter-spacing:-.026em;}
+.eml-site-v553 :is(a,button,summary,input,select,textarea):focus-visible {
+  outline:3px solid var(--eml-focus); outline-offset:3px;
+}
+.eml-site-v553 main :is(h1,h2,h3,p,li,td,th) {overflow-wrap:break-word;}
+.eml-site-v553 :is(.top,.site-header,body > header) {
+  background:var(--eml-night); border-color:#74cede48;
+  box-shadow:0 6px 25px #09203531;color:#f6fbff;
+}
+body.eml-site-v553>header:not([class]) {background:var(--eml-night);border-color:#74cede48;color:white;}
+.eml-site-v553 :is(.top,.site-header) .brand,.eml-site-v553 :is(.top,.site-header) .brand strong {color:#fff}
+.eml-site-v553 :is(.top,.site-header) .brand small {color:#bce6f3;}
+.eml-site-v553 :is(.top,.site-header) .brand img {
+  border-radius:10px;box-shadow:0 0 0 1px #84cede91,0 1px 11px #30bace56;
+}
+.eml-site-v553 :is(.top,.site-header) nav a {
+  color:#f1f9fe; border-radius:8px;text-decoration:none;
+}
+.eml-site-v553 :is(.top,.site-header) nav a:is(:hover,:focus-visible,[aria-current="page"]) {
+  color:#fff;background:#2f759086;
+}
+.eml-site-v553 :is(.top,.site-header) nav a:focus-visible {outline-color:#7ce7f4;}
+.eml-site-v553 :is(.top,.site-header) :is(.lang,.lang-switch,.locale-links,.language-switch) a {
+  border:1px solid #8dd5e983;color:#e6f8ff;background:#153c5e;
+}
+.eml-site-v553 .top .menu,.eml-site-v553 .site-header .nav-toggle {
+  border:1px solid #9ad6e19e;color:#effaff;background:#154661;
+  border-radius:10px;min-height:42px;
+}
+.eml-site-v553 .top .navcta.btn,.eml-site-v553 .cab-dock .cab-dock-install {
+  color:#0b213d;background:linear-gradient(135deg,#9bf2ff,#51cfe0);border-color:#adf2f9;
+}
+.eml-site-v553 :is(.cab-hero,.subhero,.page-hero,.section.dark) {
+  color:#f5fbff;background:var(--eml-night);border-block-end:1px solid #3f879b;
+}
+.eml-site-v553 :is(.cab-hero,.subhero,.page-hero,.section.dark) h1,
+.eml-site-v553 :is(.cab-hero,.subhero,.page-hero,.section.dark) h2 {color:#f5fbff}
+.eml-site-v553 :is(.cab-hero,.subhero,.page-hero,.section.dark) p {color:#d9effa}
+.eml-site-v553 :is(.cab-hero,.subhero,.page-hero,.section.dark) :is(.eyebrow,.cab-kicker,h1 em) {color:#72e2f0}
+.eml-site-v553 .page-hero :is(.small,.eyebrow) {color:#8cebf4}
+.eml-site-v553 :is(.cab-product,.cab-panel-figure,.eml-demo-mode>a) {
+  border-color:#91d7e390;box-shadow:0 16px 38px #06192e38,0 0 0 1px #bce8f046;
+}
+.eml-site-v553 :is(.cab-frame-top,.cab-product figcaption) {
+  background:#173b59;color:#e4f8ff;
+}
+.eml-site-v553 .eml-demo-feature {
+  color:var(--eml-ink);
+  background:radial-gradient(ellipse at 95% 0%,#cceff5,transparent 56%),linear-gradient(140deg,#f7fcff,#e8f5fc);
+  border-color:var(--eml-line);
+}
+.eml-site-v553 .eml-demo-player video {
+  border-color:#488ea8;box-shadow:0 14px 36px #0a2d4932,0 0 0 1px #9edfe95c;
+}
+.eml-site-v553 :is(.section.light,.theme-section,.module-section,.cab-flow,.cab-stories,#contact) {
+  color:var(--eml-ink);background:linear-gradient(155deg,#f5fbff,#edf7fc);
+}
+.eml-site-v553 :is(.section-heading,.cab-section-head) :is(.eyebrow,.cab-kicker),
+.eml-site-v553 :is(.module-copy,.video-copy) .eyebrow {color:#086079;}
+.eml-site-v553 :is(.videocard,.cards3 article,.downloadgrid article,.module,.bento-card,.cab-review-card,.cab-story,.cab-country-card,.cab-region-card,.finalcta,.content-shell,.cab-panel,.module-panel,.gallery-tools) {
+  color:var(--eml-ink);background:var(--eml-card);border-color:var(--eml-line);
+  box-shadow:var(--eml-shadow);
+}
+.eml-site-v553 :is(.cards3,.downloadgrid,.module-copy,.cab-story,.content-shell,.gallery-tools,.cab-review-card) p {color:var(--eml-muted);}
+.eml-site-v553 :is(.btn.primary,.cab-primary,.cab-action.cab-primary,.primary-button) {
+  background:linear-gradient(135deg,#0d7892,#0a5877);
+  color:#fff;border-color:#0b637d;box-shadow:0 5px 14px #0a658022;
+}
+.eml-site-v553 :is(.btn.secondary,.cab-secondary,.filters button,.cab-step) {
+  color:#123a56;background:linear-gradient(145deg,#fff,#e8f6fd);
+  border-color:#b9d9e6;
+}
+.eml-site-v553 :is(.filters button,[data-v10-filter],.cab-step)[aria-pressed="true"],
+.eml-site-v553 .cab-step[aria-selected="true"] {
+  color:white;background:linear-gradient(128deg,#106f89,#0d4d6b);border-color:#0c5b75;
+}
+.eml-site-v553 :is(.cab-hero,.subhero,.page-hero,.section.dark) :is(.btn.ghost,.cab-ghost) {
+  color:#f3fcff;background:#1d5272;border-color:#89d6e390;
+}
+.eml-site-v553 .cab-hero .cab-platforms {color:#d3edf9;}
+.eml-site-v553 :is(.video-frame,.film-band,.film-series) {
+  --film-navy:#0b213d;--film-accent:#46c9de;
+}
+.eml-site-v553 .shot {background:#e8f5fc;border-color:#c2dce8;}
+.eml-site-v553 .shot span,.eml-site-v553 a.textbutton {color:#0b5c77;}
+.eml-site-v553 .section.dark .synapse-shot {background:#153a56;border-color:#6ec3d35e;}
+.eml-site-v553 :is(.module-icons,.module-selector,.selector-rail) :is(button,a) img {
+  filter:drop-shadow(0 2px 2px #144d653c);
+}
+.eml-site-v553 :is(.footer,.foot,.site-footer) {
+  background:var(--eml-night);color:#f6fcff;border-top:1px solid #61bacd61;
+}
+.eml-site-v553 :is(.footer,.foot,.site-footer) :is(p,a,button,.footnote) {color:#d6ecf8;}
+.eml-site-v553 :is(.footer,.foot,.site-footer) a:hover {color:#fff;}
+.eml-site-v553 .cab-dock {
+  background:linear-gradient(133deg,#0d2743,#154564);border-color:#56b5cc;
+  box-shadow:0 10px 29px #08233c61;
+}
+.eml-site-v553 .cab-dock .cab-dock-contact {color:#fff;background:#0d637d;}
+.eml-site-v553 :is(.cab-dock,.foot,.site-footer,.cab-hero,.page-hero,.subhero) :focus-visible {
+  outline-color:#79e9f7;
+}
+.eml-site-v553 .cab-dock a:focus-visible {outline-offset:0;}
+.eml-site-v553 #faq details {
+  margin:8px 0;padding:1rem 1.15rem;border:1px solid #c2dce8;border-radius:12px;
+  background:var(--eml-card);color:var(--eml-ink);
+}
+.eml-site-v553 #faq details[open] {border-color:#7bb8cb;}
+@media(max-width:900px) {
+  .eml-site-v553 .top #primary-navigation {background:#102e4a;border-color:#74cede6b;}
+  .eml-site-v553 .site-header .nav-links {background:#102e4a;}
+  .eml-site-v553 :is(.top,.site-header) nav a {padding-block:.5rem;}
+}
+@media(max-width:490px) {
+  .eml-site-v553 :is(.cab-hero,.subhero,.page-hero) h1 {font-size:clamp(1.9rem,9vw,2.65rem);}
+  .eml-site-v553 :is(.cab-hero,.subhero,.page-hero) p {max-width:100%;}
+  .eml-site-v553 .cab-dock {max-width:calc(100% - 18px);}
+  .eml-site-v553 .cab-dock a {padding-inline:8px;white-space:normal;text-align:center;}
+}
+@media(print) {
+  body.eml-site-v553 {background:#fff;color:#172634;}
+}
+/* App-style language bar and a dashboard preview that leaves room for headings. */
+.eml-site-v553 > .eml-language-links {
+  display:flex;justify-content:center;align-items:center;gap:clamp(5px,1vw,10px);
+  background:linear-gradient(110deg,#f6fcff,#e9f6fc);border-bottom:1px solid #c8e0ec;
+  padding:5px 12px;
+}
+.eml-site-v553 > .eml-language-links a {
+  display:inline-flex;align-items:center;justify-content:center;
+  border-radius:8px;min-height:30px;padding:3px 10px;text-decoration:none;
+  background:linear-gradient(145deg,#fff,#eef8fc);border:1px solid #bddae7;color:#16425e;
+  font-size:.81rem;font-weight:670;
+}
+.eml-site-v553 > .eml-language-links a:hover,
+.eml-site-v553 > .eml-language-links a[aria-current="page"] {
+  background:linear-gradient(145deg,#d9f5fb,#b2e8f3);border-color:#8bcbdc;color:#0b3550;
+}
+@media(min-width:1000px) {
+  .eml-site-v553 .cab-hero {padding-block:clamp(34px,4.3vw,69px);}
+  .eml-site-v553 .cab-hero-body {grid-template-columns:minmax(0,.90fr) minmax(0,1.10fr);}
+  .eml-site-v553 .cab-hero h1 {font-size:clamp(2.6rem,4.4vw,4.65rem);line-height:1.04;}
+  .eml-site-v553 .cab-product--dashboard {width:min(100%,640px);}
+}

@@ -19,7 +19,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Poppins', sans-serif; background: var(--bg-body); color: var(--text-main); min-height: 100vh; display: flex; flex-direction: column; }
-        
+
         /* HEADER */
         header { background: rgba(9, 40, 61, 0.95); color: white; padding: 12px 0; border-bottom: 2px solid var(--primary); position: sticky; top:0; z-index: 100; backdrop-filter: blur(10px); }
         .container { max-width: 1400px; margin: 0 auto; padding: 0 20px; }
@@ -31,15 +31,15 @@
         /* LAYOUT */
         .main-content { flex: 1; padding: 30px 0; }
         .generator-wrapper { display: flex; flex-wrap: wrap; gap: 30px; align-items: flex-start; }
-        
+
         /* SIDEBAR (Contenu seulement) */
         .controls-panel { flex: 1; min-width: 300px; background: white; padding: 25px; border-radius: var(--radius); box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
         .controls-panel h2 { font-size: 1.3rem; color: var(--secondary); margin-bottom: 20px; border-bottom: 2px solid #edf2f7; padding-bottom: 10px; }
-        
+
         .form-group { margin-bottom: 15px; }
         .form-group label { display: block; font-weight: 600; font-size: 0.8rem; color: #718096; margin-bottom: 5px; }
         .form-control { width: 100%; padding: 10px; border: 1px solid #e2e8f0; border-radius: 8px; font-family: inherit; font-size: 0.9rem; }
-        
+
         .file-upload-wrapper { border: 2px dashed #cbd5e0; padding: 15px; text-align: center; border-radius: 8px; cursor: pointer; position: relative; background: #f8fafc; }
         .file-upload-wrapper input { position: absolute; left: 0; top: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
 
@@ -49,7 +49,7 @@
         .preview-panel { flex: 1.5; min-width: 320px; display: flex; flex-direction: column; align-items: center; position: relative; }
         .canvas-container { position: relative; background: #e2e8f0; padding: 10px; border-radius: var(--radius); width: 100%; display: flex; justify-content: center; overflow: hidden; }
         canvas { background: white; box-shadow: 0 10px 25px rgba(0,0,0,0.15); max-width: 100%; height: auto; display: block; cursor: pointer; }
-        
+
         /* --- MENU FLOTTANT CONTEXTUEL --- */
         .floating-toolbar {
             display: none; /* Caché par défaut */
@@ -85,22 +85,24 @@
         /* Animation d'apparition */
         @keyframes popIn { from { opacity: 0; transform: scale(0.9) translateY(10px); } to { opacity: 1; transform: scale(1) translateY(0); } }
 
-        @media (max-width: 900px) { 
-            .generator-wrapper { flex-direction: column; } 
-            .preview-panel { order: -1; } 
+        @media (max-width: 900px) {
+            .generator-wrapper { flex-direction: column; }
+            .preview-panel { order: -1; }
             /* Sur mobile, on force le toolbar en bas de l'écran pour éviter qu'il sorte */
-            .floating-toolbar.mobile-dock { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); width: 90%; max-width: 400px; transform-origin: bottom center; } 
+            .floating-toolbar.mobile-dock { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); width: 90%; max-width: 400px; transform-origin: bottom center; }
         }
     </style>
 <style> .controls-panel,.preview-panel{border-radius:18px!important} .controls-panel{border:1px solid #dfecef} .btn-back{font-weight:700} @media(max-width:700px){.generator-wrapper{display:block}.controls-panel,.preview-panel{min-width:0!important;width:100%!important;margin-bottom:22px}.main-content{padding-top:18px}.floating-toolbar{max-width:calc(100vw - 24px)}} </style><link href="css/consent.css" rel="stylesheet">
 <style>.studio-nav-actions{display:flex;align-items:center;gap:10px}.studio-cookie-settings{padding:8px 11px;background:transparent;color:white;border:1px solid #80c4cc7d;border-radius:10px;cursor:pointer;font-size:11px;font-weight:700}.studio-cookie-settings:hover{background:#ffffff20}@media(max-width:540px){.studio-cookie-settings{font-size:0;min-height:40px}.studio-cookie-settings::after{content:'Cookies';font-size:11px}.logo img{height:43px}}</style><link href="css/premium-v6.css?v=20261122-73" rel="stylesheet"><link href="css/fontawesome-open-v74.css?v=20261123-74" rel="stylesheet"><link rel="stylesheet" href="cabinet-dock.css?v=1">
-  <link rel="canonical" href="https://easymedicalink.sastoukadigital.com/generateur.html"><link rel="alternate" hreflang="fr" href="https://easymedicalink.sastoukadigital.com/generateur.html"><link rel="alternate" hreflang="en" href="https://easymedicalink.sastoukadigital.com/en-generateur.html"><link rel="alternate" hreflang="es" href="https://easymedicalink.sastoukadigital.com/es-generateur.html"><link rel="alternate" hreflang="x-default" href="https://easymedicalink.sastoukadigital.com/generateur.html"></head>
-<body>
+  <link rel="canonical" href="https://easymedicalink.sastoukadigital.com/generateur.html"><link rel="alternate" hreflang="fr" href="https://easymedicalink.sastoukadigital.com/generateur.html"><link rel="alternate" hreflang="en" href="https://easymedicalink.sastoukadigital.com/en-generateur.html"><link rel="alternate" hreflang="es" href="https://easymedicalink.sastoukadigital.com/es-generateur.html"><link rel="alternate" hreflang="x-default" href="https://easymedicalink.sastoukadigital.com/generateur.html">
+<link rel="stylesheet" href="/css/v553-site.css?v=1">
+</head>
+<body class="eml-site-v553">
 <header>
 <div class="container">
 <nav class="navbar">
 <a class="logo" href="index.html">
-<img alt="Logo EasyMedicaLink" src="assets/logo-easymedicalink.png"> 
+<img alt="Logo EasyMedicaLink" src="assets/logo-easymedicalink.png">
                     EasyMedicaLink
                 </a>
 <div class="studio-nav-actions"><button class="studio-cookie-settings" data-cookie-settings="" type="button">Préférences cookies</button><a aria-label="Retour au site" class="btn-back" href="index.html"><svg aria-hidden="true" class="icon fa-icon studio-svg-icon" focusable="false" viewbox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.2 288 416 288c17.7 0 32-14.3 32-32s-14.3-32-32-32l-306.7 0L214.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"></path></svg></a></div>
@@ -209,10 +211,10 @@ Médecine Générale &amp; Échographie</textarea>
         const ctx = canvas.getContext('2d');
         const toolbar = document.getElementById('floatingToolbar');
         const toolbarTitle = document.getElementById('toolbarTitle');
-        
+
         let uploadedLogo = new Image();
         let logoLoaded = false;
-        
+
         // Stockage des positions pour la détection de clic
         let hitZones = { logo: {}, text: {}, footer: {} };
         let selectedElement = null;
@@ -308,7 +310,7 @@ Médecine Générale &amp; Échographie</textarea>
             // 1. Configurer le contenu
             document.querySelectorAll('.tool-section').forEach(el => el.classList.remove('active'));
             document.getElementById(`tools-${element}`).classList.add('active');
-            
+
             let title = "Outils";
             if(element === 'logo') title = "Modifier Logo";
             if(element === 'text') title = "Modifier Textes";
@@ -346,7 +348,7 @@ Médecine Générale &amp; Échographie</textarea>
             } else {
                 // Sur PC : Juste en dessous de l'élément, aligné à gauche
                 toolbar.classList.remove('mobile-dock');
-                
+
                 let targetLeft = elScreenX;
                 let targetTop = elScreenY + elScreenH + 15; // 15px de marge
 
@@ -372,7 +374,7 @@ Médecine Générale &amp; Échographie</textarea>
 
             const baseMarginX = 80;
             const baseMarginY = 80;
-            const baseLogoSize = 240; 
+            const baseLogoSize = 240;
 
             // Params
             const logoScale = parseFloat(inputs.logoScale.value);
@@ -386,7 +388,7 @@ Médecine Générale &amp; Échographie</textarea>
             // 1. Watermark
             if (logoLoaded) {
                 ctx.save();
-                ctx.globalAlpha = 0.08; 
+                ctx.globalAlpha = 0.08;
                 const wmWidth = canvas.width * 0.55;
                 const wmHeight = (uploadedLogo.height / uploadedLogo.width) * wmWidth;
                 ctx.drawImage(uploadedLogo, (canvas.width - wmWidth)/2, (canvas.height - wmHeight)/2, wmWidth, wmHeight);
@@ -400,10 +402,10 @@ Médecine Générale &amp; Échographie</textarea>
                 let drawH = (uploadedLogo.height / uploadedLogo.width) * drawW;
                 const lx = baseMarginX + logoX;
                 const ly = baseMarginY + logoY;
-                
+
                 ctx.drawImage(uploadedLogo, lx, ly, drawW, drawH);
                 finalLogoW = drawW;
-                
+
                 // Save Zone
                 hitZones.logo = { x: lx, y: ly, w: drawW, h: drawH };
             }
@@ -411,10 +413,10 @@ Médecine Générale &amp; Échographie</textarea>
             // 3. Textes
             let defaultTextX = logoLoaded ? (baseMarginX + finalLogoW + 40) : baseMarginX;
             const tx = defaultTextX + textX;
-            let ty = baseMarginY + 60 + textY; 
+            let ty = baseMarginY + 60 + textY;
             const startTy = ty - (50 * textScale); // Approx haut du bloc
 
-            ctx.textAlign = "left"; 
+            ctx.textAlign = "left";
 
             // Titre
             ctx.fillStyle = inputs.colorMain.value;
@@ -422,7 +424,7 @@ Médecine Générale &amp; Échographie</textarea>
             ctx.fillText(inputs.centerName.value.toUpperCase(), tx, ty);
 
             // Médecin
-            ty += (60 * textScale); 
+            ty += (60 * textScale);
             ctx.fillStyle = inputs.colorSub.value;
             ctx.font = `600 ${36 * textScale}px 'Arial', sans-serif`;
             ctx.fillText(inputs.docName.value, tx, ty);
@@ -430,7 +432,7 @@ Médecine Générale &amp; Échographie</textarea>
             // Adresse
             ty += (50 * textScale);
             ctx.font = `italic ${28 * textScale}px 'Arial', sans-serif`;
-            ctx.fillStyle = "#555555"; 
+            ctx.fillStyle = "#555555";
             const lines = inputs.address.value.split('\n');
             lines.forEach(line => {
                 ctx.fillText(line, tx, ty);
@@ -442,7 +444,7 @@ Médecine Générale &amp; Échographie</textarea>
 
             // 4. Footer
             const fy = (canvas.height - 100) + footerY;
-            
+
             ctx.beginPath();
             ctx.moveTo(baseMarginX, fy - 50);
             ctx.lineTo(canvas.width - baseMarginX, fy - 50);
@@ -450,9 +452,9 @@ Médecine Générale &amp; Échographie</textarea>
             ctx.lineWidth = 3;
             ctx.stroke();
 
-            ctx.textAlign = "center"; 
+            ctx.textAlign = "center";
             ctx.fillStyle = inputs.colorMain.value;
-            ctx.font = "bold 28px 'Courier New', monospace"; 
+            ctx.font = "bold 28px 'Courier New', monospace";
             ctx.fillText(inputs.footerText.value, canvas.width/2, fy);
 
             hitZones.footer = { x: baseMarginX, y: fy - 70, w: canvas.width - 160, h: 100 };
@@ -465,7 +467,7 @@ Médecine Générale &amp; Échographie</textarea>
                 ctx.lineWidth = 3;
                 ctx.setLineDash([10, 5]);
                 ctx.strokeRect(z.x - 10, z.y - 10, z.w + 20, z.h + 20);
-                
+
                 // Petit label "Modifier"
                 ctx.fillStyle = "#4299e1";
                 ctx.fillRect(z.x - 10, z.y - 40, 100, 30);
@@ -483,7 +485,7 @@ Médecine Générale &amp; Échographie</textarea>
             const prevSelect = selectedElement;
             selectedElement = null;
             drawCanvas();
-            
+
             const link = document.createElement('a');
             const safeName = inputs.centerName.value.replace(/[^a-z0-9]/gi, '_').toLowerCase();
             link.download = `Papier_Entete_${safeName}.png`;

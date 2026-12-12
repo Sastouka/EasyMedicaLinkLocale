@@ -38,7 +38,7 @@
  let current=0,trigger;
  function open(n){
   current=(n+items.length)%items.length;
-  const a=items[current];title.textContent=a.dataset.title;im.alt=a.dataset.title;im.src=a.dataset.cabSrc;
+  const a=items[current];title.textContent=a.dataset.title;im.alt=a.dataset.title;im.src=a.matches('.cab-hero-shot')?(a.querySelector('img')?.currentSrc||a.dataset.cabSrc):a.dataset.cabSrc;
   area.classList.remove('cab-zoom');zoom.setAttribute('aria-pressed','false');area.scrollTo(0,0);
  }
  items.forEach((item,i)=>item.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;e.preventDefault();trigger=item;open(i);d.showModal()}));
