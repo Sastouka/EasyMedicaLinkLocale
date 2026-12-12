@@ -48,3 +48,4 @@ body.eml-site-v553 .top .navcta.btn:hover,body.eml-site-v553 .cab-hero .cab-acti
 .nacre-guide .eml-mode-button{border-radius:12px}
 .eml-site-v553 .cab-hero::before{opacity:.28}
 .eml-site-v553 .cab-hero .cab-hero-copy .cab-deck{max-width:47ch}
+.nacre-brand-icon{display:inline-block;width:19px;height:19px;object-fit:contain;vertical-align:-.2em;margin-inline-end:.32em;filter:brightness(0) saturate(100%) invert(37%) sepia(23%) saturate(1949%) hue-rotate(117deg)}.btn.primary .nacre-brand-icon{filter:brightness(0) invert(1)}html[data-eml-mode=night] .btn.primary .nacre-brand-icon{filter:brightness(0)}html[data-eml-mode=night] .cab-dock-contact .nacre-brand-icon,html[data-eml-mode=night] .btn.secondary .nacre-brand-icon{filter:brightness(0) invert(1)}
