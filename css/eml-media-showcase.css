@@ -18,7 +18,7 @@ body[data-page="index"] .film-band[id] .film-screen video{width:100%;height:auto
 #visuel-installation .device-photo{display:block;position:absolute;inset:0;width:100%;height:100%;min-height:0;max-width:none;aspect-ratio:auto;object-fit:fill}
 #visuel-installation .device-preview-overlays{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 #visuel-installation .device-desktop{width:256px;height:168px;transform:matrix3d(1.04127966,.018557907,0,.000226316,.039708241,.974293733,0,-.000262151,0,0,1,0,109,82,0,1)}
-#visuel-installation .device-phone{width:68px;height:143px;transform:matrix3d(1.126813043,-.018112404,0,.000330985,.111688646,1.001280947,0,.000083371,0,0,1,0,406,127,0,1)}
+#visuel-installation .device-preview-plane .device-phone{width:68px;height:143px;border-radius:7px;transform:matrix3d(1.04537141,0.015078502,0,0.000212259,-0.059374785,0.906379388,0,-0.000322209,0,0,1,0,405.8,123.75,0,1)}
 
 .eml-nav-icon{display:inline-block;width:1.1em;height:1.1em;flex:0 0 auto;vertical-align:-.2em}
 #fonctionnalites [data-rail-prev],#fonctionnalites [data-rail-next]{display:inline-grid;place-items:center;min-width:36px;min-height:36px}
