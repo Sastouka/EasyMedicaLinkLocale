@@ -24,3 +24,12 @@ body[data-page="index"] .film-band[id] .film-screen video{width:100%;height:auto
 #fonctionnalites [data-rail-prev],#fonctionnalites [data-rail-next]{display:inline-grid;place-items:center;min-width:36px;min-height:36px}
 #fonctionnalites :is([data-rail-prev],[data-rail-next]) .eml-nav-icon{width:19px;height:19px}
 @media(max-width:740px){#fonctionnalites [data-rail-prev],#fonctionnalites [data-rail-next]{min-width:42px;min-height:42px}}
+
+/* guided-demo-compact: desktop only; preserve mobile width and portrait films. */
+@media(min-width:741px) {
+  html:is([lang="fr"], [lang="en"]) body[data-page="index"] #video.eml-demo-feature .eml-demo-player {
+    width:80%;
+    max-width:80%;
+    margin-inline:auto;
+  }
+}
