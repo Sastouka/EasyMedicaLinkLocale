@@ -1,0 +1,18 @@
+/* Homepage hero: mobile-first demo entry. */
+@media (max-width: 767px) {
+  .eml-site-v553 .cab-hero {padding-block:0!important}
+  .eml-site-v553 .cab-hero .cab-hero-body {padding-block:20px 26px!important;gap:16px!important}
+  .eml-site-v553 .cab-hero .cab-hero-copy {padding:0!important}
+  .eml-site-v553 .cab-hero .cab-kicker {margin:0 0 7px!important}
+  .eml-site-v553 .cab-hero h1 {font-size:clamp(30px,9vw,42px)!important;line-height:1.05!important;margin:0 0 9px!important}
+  .eml-site-v553 .cab-hero .cab-deck {font-size:clamp(14px,4vw,17px)!important;line-height:1.42!important;margin:0 0 12px!important}
+  .eml-site-v553 .cab-hero .cab-actions {display:flex!important;flex-flow:row wrap!important;gap:8px!important;margin:0!important}
+  .eml-site-v553 .cab-hero .cab-action {width:auto!important;min-height:44px;padding:9px 12px!important;font-size:.87rem!important}
+  .eml-site-v553 .cab-hero .cab-platforms {margin:10px 0 0!important;font-size:.74rem!important;line-height:1.4}
+  .eml-site-v553 .cab-hero .cab-product {margin:0 auto!important}
+}
+@media (max-width:359px) {
+ .eml-site-v553 .cab-hero .cab-action {padding-inline:8px!important;font-size:.79rem!important;gap:5px!important}
+ .eml-site-v553 .cab-hero .cab-actions {gap:6px!important}
+ .eml-site-v553 .cab-hero .cab-hero-body {gap:12px!important;padding-top:16px!important}
+}
