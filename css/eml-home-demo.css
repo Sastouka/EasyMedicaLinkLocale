@@ -16,3 +16,13 @@
  .eml-site-v553 .cab-hero .cab-actions {gap:6px!important}
  .eml-site-v553 .cab-hero .cab-hero-body {gap:12px!important;padding-top:16px!important}
 }
+
+/* Compact the first-visit notice on mobile without changing consent choices. */
+@media (max-width:560px) {
+  body[data-page="index"] #cookie-consent {padding:13px 14px 12px}
+  body[data-page="index"] #cookie-consent .consent-symbol {display:none}
+  body[data-page="index"] #cookie-consent .consent-heading {margin-bottom:7px}
+  body[data-page="index"] #cookie-consent p {line-height:1.5;margin-bottom:9px}
+  body[data-page="index"] #cookie-consent .consent-buttons {grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+  body[data-page="index"] #cookie-consent .cookie-btn {padding-inline:7px}
+}
