@@ -1,0 +1,6 @@
+@media (max-width: 700px) {
+  .cab-dock[data-eml-hero-visible]:not(:focus-within) {
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
