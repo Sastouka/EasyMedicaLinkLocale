@@ -1,0 +1,38 @@
+/* Full-width module screenshots and original EasyMedicaLink module artwork. */
+body[data-page="index"] #fonctionnalites > .wrap {
+  width: calc(100% - clamp(20px, 4vw, 64px));
+  max-width: none;
+  margin-inline: auto;
+}
+body[data-page="index"] #fonctionnalites .dashboard-explorer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+body[data-page="index"] #fonctionnalites :is(.dashboard-left, .module-panels, .module-panel, .rail-shell) {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+body[data-page="index"] #fonctionnalites .module-rail > .v10-card {
+  flex: 0 0 100%;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  box-sizing: border-box;
+}
+body[data-page="index"] #fonctionnalites .module-rail .shot {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  padding: 0;
+  aspect-ratio: auto;
+}
+body[data-page="index"] #fonctionnalites .module-rail .shot img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+}
