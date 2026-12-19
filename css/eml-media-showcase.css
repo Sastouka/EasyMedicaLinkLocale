@@ -1,0 +1,26 @@
+body[data-page="index"] .eml-demo-feature .eml-demo-layout{grid-template-columns:minmax(0,1fr)}
+body[data-page="index"] .eml-demo-feature .eml-demo-player,
+body[data-page="index"] .eml-demo-feature .eml-demo-player video{width:100%;max-width:none}
+body[data-page="index"] .eml-demo-feature .eml-demo-player video{display:block;height:auto;max-height:none;object-fit:contain}
+body[data-page="index"] .film-band[id]{--film-limit:min(clamp(17rem,calc((100vh - 5.5rem)*.84353),46.5rem),61.58vh,726px)}
+@supports(height:100svh){
+  body[data-page="index"] .film-band[id]{--film-limit:min(clamp(17rem,calc((100svh - 5.5rem)*.84353),46.5rem),61.58svh,726px)}
+}
+body[data-page="index"] .film-band[id] .film-screen video{width:100%;height:auto;max-height:none;aspect-ratio:478/850;object-fit:contain}
+@media(max-width:740px){
+  body[data-page="index"] .film-band[id]{--film-limit:100%}
+  body[data-page="index"] .film-band[id] .film-screen,
+  body[data-page="index"] .eml-demo-feature .eml-demo-player{width:100%;max-width:100%;min-width:0}
+}
+#visuel-installation .device-preview{display:block;position:relative;width:100%;height:auto;aspect-ratio:640/427;overflow:hidden}
+#visuel-installation .device-preview-plane{position:relative;width:640px;height:427px;overflow:hidden}
+#visuel-installation .device-preview-plane img{display:block;position:absolute;top:0;left:0;min-height:0;max-width:none;border:0;border-radius:0;aspect-ratio:auto;object-fit:fill;transform-origin:0 0}
+#visuel-installation .device-photo{display:block;position:absolute;inset:0;width:100%;height:100%;min-height:0;max-width:none;aspect-ratio:auto;object-fit:fill}
+#visuel-installation .device-preview-overlays{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+#visuel-installation .device-desktop{width:256px;height:168px;transform:matrix3d(1.04127966,.018557907,0,.000226316,.039708241,.974293733,0,-.000262151,0,0,1,0,109,82,0,1)}
+#visuel-installation .device-phone{width:68px;height:143px;transform:matrix3d(1.126813043,-.018112404,0,.000330985,.111688646,1.001280947,0,.000083371,0,0,1,0,406,127,0,1)}
+
+.eml-nav-icon{display:inline-block;width:1.1em;height:1.1em;flex:0 0 auto;vertical-align:-.2em}
+#fonctionnalites [data-rail-prev],#fonctionnalites [data-rail-next]{display:inline-grid;place-items:center;min-width:36px;min-height:36px}
+#fonctionnalites :is([data-rail-prev],[data-rail-next]) .eml-nav-icon{width:19px;height:19px}
+@media(max-width:740px){#fonctionnalites [data-rail-prev],#fonctionnalites [data-rail-next]{min-width:42px;min-height:42px}}
